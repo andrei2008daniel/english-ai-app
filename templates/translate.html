@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Translator</h1>
+
+<form method="POST">
+    <textarea name="text_to_translate" rows="4" cols="60" placeholder="Scrie propoziția aici...">{{ text }}</textarea>
+    <br><br>
+    <label>Direction:</label>
+    <select name="direction">
+        <option value="ro_en" {% if direction == 'ro_en' %}selected{% endif %}>Română → Engleză</option>
+        <option value="en_ro" {% if direction == 'en_ro' %}selected{% endif %}>Engleză → Română</option>
+    </select>
+    <br><br>
+    <button type="submit">Translate</button>
+</form>
+
+{% if translation %}
+    <h2>Translation:</h2>
+    <p>{{ translation }}</p>
+{% endif %}
+{% endblock %}

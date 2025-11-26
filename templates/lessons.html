@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Lessons</h1>
+<p>Select a lesson to study the full Romanian theory and examples.</p>
+
+<div class="card-grid">
+    {% for lesson in lessons %}
+        <a href="{{ url_for('lesson_detail', lesson_id=lesson.id) }}" class="card">
+            <h2>{{ lesson.title }}</h2>
+            <p>{{ lesson.group }} – Nivel {{ lesson.level }}</p>
+        </a>
+    {% endfor %}
+</div>
+{% endblock %}

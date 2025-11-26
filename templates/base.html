@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Erasmus App 2</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+<nav class="navbar">
+    <a href="{{ url_for('index') }}">Home</a>
+    <a href="{{ url_for('lessons_menu') }}">Lessons</a>
+    <a href="{{ url_for('exercises_menu') }}">Exercises</a>
+    <a href="{{ url_for('test_page') }}">Test (100 Q)</a>
+    <a href="{{ url_for('translate_page') }}">Translator</a>
+</nav>
+<main class="container">
+    {% block content %}{% endblock %}
+</main>
+</body>
+</html>

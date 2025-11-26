@@ -1,0 +1,4127 @@
+[
+  {
+    "id": 1,
+    "category": "Adjectives vs Adverbs",
+    "type": "gap_fill",
+    "question": "She is a very ___ (careful) driver.",
+    "answer": "careful"
+  },
+  {
+    "id": 2,
+    "category": "Adjectives vs Adverbs",
+    "type": "gap_fill",
+    "question": "He drove ___ (careful) through the narrow streets.",
+    "answer": "carefully"
+  },
+  {
+    "id": 3,
+    "category": "Adjectives vs Adverbs",
+    "type": "gap_fill",
+    "question": "The lecture was extremely ___ (bore).",
+    "answer": "boring"
+  },
+  {
+    "id": 4,
+    "category": "Adjectives vs Adverbs",
+    "type": "gap_fill",
+    "question": "The students looked quite ___ (bore) by the end.",
+    "answer": "bored"
+  },
+  {
+    "id": 5,
+    "category": "Adjectives vs Adverbs",
+    "type": "gap_fill",
+    "question": "It was an ___ (impress) performance.",
+    "answer": "impressive"
+  },
+  {
+    "id": 6,
+    "category": "Adjectives vs Adverbs",
+    "type": "gap_fill",
+    "question": "She sang ___ (impress) in front of the jury.",
+    "answer": "impressively"
+  },
+  {
+    "id": 7,
+    "category": "Adjectives vs Adverbs",
+    "type": "gap_fill",
+    "question": "They were highly ___ (enthusiasm) about the project.",
+    "answer": "enthusiastic"
+  },
+  {
+    "id": 8,
+    "category": "Adjectives vs Adverbs",
+    "type": "gap_fill",
+    "question": "She spoke so ___ (quiet) that nobody heard her.",
+    "answer": "quietly"
+  },
+  {
+    "id": 9,
+    "category": "Adjectives vs Adverbs",
+    "type": "gap_fill",
+    "question": "The exam was surprisingly ___ (easy).",
+    "answer": "easy"
+  },
+  {
+    "id": 10,
+    "category": "Adjectives vs Adverbs",
+    "type": "gap_fill",
+    "question": "He answered all the questions ___ (confident).",
+    "answer": "confidently"
+  },
+  {
+    "id": 11,
+    "category": "Adjectives vs Adverbs",
+    "type": "rewrite_correct",
+    "question": "She sings very beautiful. (Rewrite the sentence correctly.)",
+    "answer": "She sings very beautifully."
+  },
+  {
+    "id": 12,
+    "category": "Adjectives vs Adverbs",
+    "type": "rewrite_correct",
+    "question": "He spoke in a very loud voice-ly. (Rewrite the sentence correctly.)",
+    "answer": "He spoke in a very loud voice."
+  },
+  {
+    "id": 13,
+    "category": "Adjectives vs Adverbs",
+    "type": "rewrite_correct",
+    "question": "The food smells deliciously. (Rewrite the sentence correctly.)",
+    "answer": "The food smells delicious."
+  },
+  {
+    "id": 14,
+    "category": "Adjectives vs Adverbs",
+    "type": "rewrite_correct",
+    "question": "It was an extremely bored movie. (Rewrite the sentence correctly.)",
+    "answer": "It was an extremely boring movie."
+  },
+  {
+    "id": 15,
+    "category": "Adjectives vs Adverbs",
+    "type": "rewrite_correct",
+    "question": "She looked happily at the sadly child. (Rewrite the sentence correctly.)",
+    "answer": "She looked happily at the sad child."
+  },
+  {
+    "id": 16,
+    "category": "Adjectives vs Adverbs",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "She drives careful.",
+      "She drives carefully.",
+      "She is driving careful."
+    ],
+    "answer": "She drives carefully."
+  },
+  {
+    "id": 17,
+    "category": "Adjectives vs Adverbs",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: The soup tastes ___.",
+    "options": [
+      "well",
+      "good",
+      "goodly"
+    ],
+    "answer": "good"
+  },
+  {
+    "id": 18,
+    "category": "Adjectives vs Adverbs",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "He felt nervously before the exam.",
+      "He felt nervous before the exam.",
+      "He felt nervousness before the exam."
+    ],
+    "answer": "He felt nervous before the exam."
+  },
+  {
+    "id": 19,
+    "category": "Adjectives vs Adverbs",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: She answered the question ___.",
+    "options": [
+      "polite",
+      "politely",
+      "polites"
+    ],
+    "answer": "politely"
+  },
+  {
+    "id": 20,
+    "category": "Adjectives vs Adverbs",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "It was a terribly weather.",
+      "It was terrible weather.",
+      "It was weather terribly."
+    ],
+    "answer": "It was terrible weather."
+  },
+  {
+    "id": 21,
+    "category": "Articles",
+    "type": "gap_fill",
+    "question": "He is ___ engineer working for an international company.",
+    "answer": "an"
+  },
+  {
+    "id": 22,
+    "category": "Articles",
+    "type": "gap_fill",
+    "question": "We spent the weekend in ___ countryside.",
+    "answer": "the"
+  },
+  {
+    "id": 23,
+    "category": "Articles",
+    "type": "gap_fill",
+    "question": "She bought ___ new laptop yesterday.",
+    "answer": "a"
+  },
+  {
+    "id": 24,
+    "category": "Articles",
+    "type": "gap_fill",
+    "question": "___ Nile is one of the longest rivers in the world.",
+    "answer": "The"
+  },
+  {
+    "id": 25,
+    "category": "Articles",
+    "type": "gap_fill",
+    "question": "I usually go to ___ school by bus.",
+    "answer": "Ø"
+  },
+  {
+    "id": 26,
+    "category": "Articles",
+    "type": "gap_fill",
+    "question": "They live in ___ small village near the mountains.",
+    "answer": "a"
+  },
+  {
+    "id": 27,
+    "category": "Articles",
+    "type": "gap_fill",
+    "question": "___ information you gave me was very useful.",
+    "answer": "The"
+  },
+  {
+    "id": 28,
+    "category": "Articles",
+    "type": "gap_fill",
+    "question": "She plays ___ piano professionally.",
+    "answer": "the"
+  },
+  {
+    "id": 29,
+    "category": "Articles",
+    "type": "gap_fill",
+    "question": "We visited ___ British Museum during our trip to London.",
+    "answer": "the"
+  },
+  {
+    "id": 30,
+    "category": "Articles",
+    "type": "gap_fill",
+    "question": "___ water in this area is not safe to drink.",
+    "answer": "The"
+  },
+  {
+    "id": 31,
+    "category": "Articles",
+    "type": "rewrite_correct",
+    "question": "She is teacher in a local school. (Rewrite the sentence correctly.)",
+    "answer": "She is a teacher in a local school."
+  },
+  {
+    "id": 32,
+    "category": "Articles",
+    "type": "rewrite_correct",
+    "question": "I saw interesting film last night. (Rewrite the sentence correctly.)",
+    "answer": "I saw an interesting film last night."
+  },
+  {
+    "id": 33,
+    "category": "Articles",
+    "type": "rewrite_correct",
+    "question": "We went to cinema yesterday. (Rewrite the sentence correctly.)",
+    "answer": "We went to the cinema yesterday."
+  },
+  {
+    "id": 34,
+    "category": "Articles",
+    "type": "rewrite_correct",
+    "question": "Sun is very hot today. (Rewrite the sentence correctly.)",
+    "answer": "The sun is very hot today."
+  },
+  {
+    "id": 35,
+    "category": "Articles",
+    "type": "rewrite_correct",
+    "question": "He wants to learn to play guitar. (Rewrite the sentence correctly.)",
+    "answer": "He wants to learn to play the guitar."
+  },
+  {
+    "id": 36,
+    "category": "Articles",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: She is ___ honest person.",
+    "options": [
+      "a",
+      "an",
+      "the"
+    ],
+    "answer": "an"
+  },
+  {
+    "id": 37,
+    "category": "Articles",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "He went to a work by train.",
+      "He went to work by train.",
+      "He went to the work by train."
+    ],
+    "answer": "He went to work by train."
+  },
+  {
+    "id": 38,
+    "category": "Articles",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: They moved to ___ Netherlands last year.",
+    "options": [
+      "Ø",
+      "the",
+      "a"
+    ],
+    "answer": "the"
+  },
+  {
+    "id": 39,
+    "category": "Articles",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "We stayed in hotel near the sea.",
+      "We stayed in a hotel near the sea.",
+      "We stayed in the hotel near sea."
+    ],
+    "answer": "We stayed in a hotel near the sea."
+  },
+  {
+    "id": 40,
+    "category": "Articles",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: ___ English is widely spoken around the world.",
+    "options": [
+      "An",
+      "The",
+      "Ø"
+    ],
+    "answer": "Ø"
+  },
+  {
+    "id": 41,
+    "category": "Comparatives & Superlatives",
+    "type": "gap_fill",
+    "question": "This exercise is much ___ (difficult) than the previous one.",
+    "answer": "more difficult"
+  },
+  {
+    "id": 42,
+    "category": "Comparatives & Superlatives",
+    "type": "gap_fill",
+    "question": "She is the ___ (talented) student in the class.",
+    "answer": "most talented"
+  },
+  {
+    "id": 43,
+    "category": "Comparatives & Superlatives",
+    "type": "gap_fill",
+    "question": "The train is usually ___ (fast) than the bus.",
+    "answer": "faster"
+  },
+  {
+    "id": 44,
+    "category": "Comparatives & Superlatives",
+    "type": "gap_fill",
+    "question": "Today is the ___ (hot) day of the year.",
+    "answer": "hottest"
+  },
+  {
+    "id": 45,
+    "category": "Comparatives & Superlatives",
+    "type": "gap_fill",
+    "question": "My results were slightly ___ (good) than last time.",
+    "answer": "better"
+  },
+  {
+    "id": 46,
+    "category": "Comparatives & Superlatives",
+    "type": "gap_fill",
+    "question": "This is by far the ___ (interesting) book I have ever read.",
+    "answer": "most interesting"
+  },
+  {
+    "id": 47,
+    "category": "Comparatives & Superlatives",
+    "type": "gap_fill",
+    "question": "His explanation was ___ (clear) than the teacher's.",
+    "answer": "clearer"
+  },
+  {
+    "id": 48,
+    "category": "Comparatives & Superlatives",
+    "type": "gap_fill",
+    "question": "Living in the city is often ___ (expensive) than living in the countryside.",
+    "answer": "more expensive"
+  },
+  {
+    "id": 49,
+    "category": "Comparatives & Superlatives",
+    "type": "gap_fill",
+    "question": "Your idea is ___ (practical) than mine.",
+    "answer": "more practical"
+  },
+  {
+    "id": 50,
+    "category": "Comparatives & Superlatives",
+    "type": "gap_fill",
+    "question": "He is one of the ___ (reliable) colleagues I have ever had.",
+    "answer": "most reliable"
+  },
+  {
+    "id": 51,
+    "category": "Comparatives & Superlatives",
+    "type": "rewrite_correct",
+    "question": "This problem is more easy than that one. (Rewrite the sentence correctly.)",
+    "answer": "This problem is easier than that one."
+  },
+  {
+    "id": 52,
+    "category": "Comparatives & Superlatives",
+    "type": "rewrite_correct",
+    "question": "She is the most tallest girl in the team. (Rewrite the sentence correctly.)",
+    "answer": "She is the tallest girl in the team."
+  },
+  {
+    "id": 53,
+    "category": "Comparatives & Superlatives",
+    "type": "rewrite_correct",
+    "question": "My car is more faster than yours. (Rewrite the sentence correctly.)",
+    "answer": "My car is faster than yours."
+  },
+  {
+    "id": 54,
+    "category": "Comparatives & Superlatives",
+    "type": "rewrite_correct",
+    "question": "He is the more intelligent student in the group. (Rewrite the sentence correctly.)",
+    "answer": "He is the most intelligent student in the group."
+  },
+  {
+    "id": 55,
+    "category": "Comparatives & Superlatives",
+    "type": "rewrite_correct",
+    "question": "This exercise is the most difficulter of all. (Rewrite the sentence correctly.)",
+    "answer": "This exercise is the most difficult of all."
+  },
+  {
+    "id": 56,
+    "category": "Comparatives & Superlatives",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: This test is ___ than the last one.",
+    "options": [
+      "difficult",
+      "more difficult",
+      "most difficult"
+    ],
+    "answer": "more difficult"
+  },
+  {
+    "id": 57,
+    "category": "Comparatives & Superlatives",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "She is more kinder than her sister.",
+      "She is kinder than her sister.",
+      "She is the kinder than her sister."
+    ],
+    "answer": "She is kinder than her sister."
+  },
+  {
+    "id": 58,
+    "category": "Comparatives & Superlatives",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: It was the ___ day of my life.",
+    "options": [
+      "more exciting",
+      "most exciting",
+      "excitingest"
+    ],
+    "answer": "most exciting"
+  },
+  {
+    "id": 59,
+    "category": "Comparatives & Superlatives",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "London is more big than Manchester.",
+      "London is bigger than Manchester.",
+      "London is the more big than Manchester."
+    ],
+    "answer": "London is bigger than Manchester."
+  },
+  {
+    "id": 60,
+    "category": "Comparatives & Superlatives",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: He is ___ of the two brothers.",
+    "options": [
+      "the older",
+      "older",
+      "the oldest"
+    ],
+    "answer": "the older"
+  },
+  {
+    "id": 61,
+    "category": "Conditionals",
+    "type": "gap_fill",
+    "question": "If she ___ (study) harder, she will pass the exam.",
+    "answer": "studies"
+  },
+  {
+    "id": 62,
+    "category": "Conditionals",
+    "type": "gap_fill",
+    "question": "If I ___ (be) you, I would accept the offer.",
+    "answer": "were"
+  },
+  {
+    "id": 63,
+    "category": "Conditionals",
+    "type": "gap_fill",
+    "question": "If it had rained, we ___ (stay) at home.",
+    "answer": "would have stayed"
+  },
+  {
+    "id": 64,
+    "category": "Conditionals",
+    "type": "gap_fill",
+    "question": "If he ___ (not forget) his ticket, he wouldn’t have missed the train.",
+    "answer": "had not forgotten"
+  },
+  {
+    "id": 65,
+    "category": "Conditionals",
+    "type": "gap_fill",
+    "question": "If they ___ (arrive) earlier, they could have seen the presentation.",
+    "answer": "had arrived"
+  },
+  {
+    "id": 66,
+    "category": "Conditionals",
+    "type": "gap_fill",
+    "question": "If you heat ice, it ___ (melt).",
+    "answer": "melts"
+  },
+  {
+    "id": 67,
+    "category": "Conditionals",
+    "type": "gap_fill",
+    "question": "If we ___ (leave) now, we might catch the last bus.",
+    "answer": "leave"
+  },
+  {
+    "id": 68,
+    "category": "Conditionals",
+    "type": "gap_fill",
+    "question": "If she ___ (know) about the meeting, she would have come.",
+    "answer": "had known"
+  },
+  {
+    "id": 69,
+    "category": "Conditionals",
+    "type": "gap_fill",
+    "question": "If I ___ (win) the lottery, I would travel around the world.",
+    "answer": "won"
+  },
+  {
+    "id": 70,
+    "category": "Conditionals",
+    "type": "gap_fill",
+    "question": "If he doesn’t apologise, she ___ (not forgive) him.",
+    "answer": "won't forgive"
+  },
+  {
+    "id": 71,
+    "category": "Conditionals",
+    "type": "rewrite_correct",
+    "question": "If you will study, you will pass the test. (Rewrite using correct conditional.)",
+    "answer": "If you study, you will pass the test."
+  },
+  {
+    "id": 72,
+    "category": "Conditionals",
+    "type": "rewrite_correct",
+    "question": "If I would be rich, I would buy a house. (Rewrite the sentence correctly.)",
+    "answer": "If I were rich, I would buy a house."
+  },
+  {
+    "id": 73,
+    "category": "Conditionals",
+    "type": "rewrite_correct",
+    "question": "If he knew the answer, he would have told you yesterday. (Correct to express unreal past.)",
+    "answer": "If he had known the answer, he would have told you yesterday."
+  },
+  {
+    "id": 74,
+    "category": "Conditionals",
+    "type": "rewrite_correct",
+    "question": "If she didn’t missed the bus, she would be here now. (Rewrite the sentence correctly.)",
+    "answer": "If she hadn’t missed the bus, she would be here now."
+  },
+  {
+    "id": 75,
+    "category": "Conditionals",
+    "type": "rewrite_correct",
+    "question": "If it will rain tomorrow, we stay at home. (Rewrite the sentence correctly.)",
+    "answer": "If it rains tomorrow, we will stay at home."
+  },
+  {
+    "id": 76,
+    "category": "Conditionals",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: If I ___ more time, I would learn another language.",
+    "options": [
+      "have",
+      "had",
+      "would have"
+    ],
+    "answer": "had"
+  },
+  {
+    "id": 77,
+    "category": "Conditionals",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "If he had studied, he would pass the exam.",
+      "If he had studied, he would have passed the exam.",
+      "If he would study, he would have passed the exam."
+    ],
+    "answer": "If he had studied, he would have passed the exam."
+  },
+  {
+    "id": 78,
+    "category": "Conditionals",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: If you ___ earlier, we wouldn’t be late now.",
+    "options": [
+      "left",
+      "had left",
+      "would leave"
+    ],
+    "answer": "had left"
+  },
+  {
+    "id": 79,
+    "category": "Conditionals",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "If it rains, we would stay at home.",
+      "If it rains, we will stay at home.",
+      "If it will rain, we stay at home."
+    ],
+    "answer": "If it rains, we will stay at home."
+  },
+  {
+    "id": 80,
+    "category": "Conditionals",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: If she ___ more confident, she might speak up.",
+    "options": [
+      "is",
+      "were",
+      "had been"
+    ],
+    "answer": "were"
+  },
+  {
+    "id": 81,
+    "category": "Future Continuous",
+    "type": "gap_fill",
+    "question": "This time tomorrow, I ___ (fly) to New York.",
+    "answer": "will be flying"
+  },
+  {
+    "id": 82,
+    "category": "Future Continuous",
+    "type": "gap_fill",
+    "question": "Don’t call me at nine; I ___ (have) dinner with my family.",
+    "answer": "will be having"
+  },
+  {
+    "id": 83,
+    "category": "Future Continuous",
+    "type": "gap_fill",
+    "question": "Next week at this hour, they ___ (sit) in the exam room.",
+    "answer": "will be sitting"
+  },
+  {
+    "id": 84,
+    "category": "Future Continuous",
+    "type": "gap_fill",
+    "question": "He ___ (work) late tonight, so he can’t come to the party.",
+    "answer": "will be working"
+  },
+  {
+    "id": 85,
+    "category": "Future Continuous",
+    "type": "gap_fill",
+    "question": "We ___ (travel) across Europe during the summer holidays.",
+    "answer": "will be traveling"
+  },
+  {
+    "id": 86,
+    "category": "Future Continuous",
+    "type": "gap_fill",
+    "question": "At 8 p.m. tomorrow, she ___ (give) her presentation.",
+    "answer": "will be giving"
+  },
+  {
+    "id": 87,
+    "category": "Future Continuous",
+    "type": "gap_fill",
+    "question": "They ___ (not sleep) when you arrive; they’ll be waiting for you.",
+    "answer": "won't be sleeping"
+  },
+  {
+    "id": 88,
+    "category": "Future Continuous",
+    "type": "gap_fill",
+    "question": "Will you ___ (use) the car this afternoon?",
+    "answer": "be using"
+  },
+  {
+    "id": 89,
+    "category": "Future Continuous",
+    "type": "gap_fill",
+    "question": "This time next year, I ___ (study) at university.",
+    "answer": "will be studying"
+  },
+  {
+    "id": 90,
+    "category": "Future Continuous",
+    "type": "gap_fill",
+    "question": "He ___ (not attend) the meeting because he will be flying abroad.",
+    "answer": "will not be attending"
+  },
+  {
+    "id": 91,
+    "category": "Future Continuous",
+    "type": "rewrite_correct",
+    "question": "At 7 tomorrow I will cook dinner. (Rewrite to emphasise the action in progress.)",
+    "answer": "At 7 tomorrow I will be cooking dinner."
+  },
+  {
+    "id": 92,
+    "category": "Future Continuous",
+    "type": "rewrite_correct",
+    "question": "Don’t call her at six; she will have a shower. (Use Future Continuous.)",
+    "answer": "Don’t call her at six; she will be having a shower."
+  },
+  {
+    "id": 93,
+    "category": "Future Continuous",
+    "type": "rewrite_correct",
+    "question": "This time next week, I will lie on the beach. (Use Future Continuous.)",
+    "answer": "This time next week, I will be lying on the beach."
+  },
+  {
+    "id": 94,
+    "category": "Future Continuous",
+    "type": "rewrite_correct",
+    "question": "They will work on the project all weekend. (Use Future Continuous.)",
+    "answer": "They will be working on the project all weekend."
+  },
+  {
+    "id": 95,
+    "category": "Future Continuous",
+    "type": "rewrite_correct",
+    "question": "He will drive to work at 8 a.m. as usual. (Use Future Continuous.)",
+    "answer": "He will be driving to work at 8 a.m. as usual."
+  },
+  {
+    "id": 96,
+    "category": "Future Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: At 10 a.m. tomorrow, we ___ the exam.",
+    "options": [
+      "will write",
+      "will be writing",
+      "are writing"
+    ],
+    "answer": "will be writing"
+  },
+  {
+    "id": 97,
+    "category": "Future Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "This time tomorrow I will study.",
+      "This time tomorrow I will be studying.",
+      "This time tomorrow I am studying."
+    ],
+    "answer": "This time tomorrow I will be studying."
+  },
+  {
+    "id": 98,
+    "category": "Future Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: Don’t disturb her; she ___ for her test.",
+    "options": [
+      "will be studying",
+      "will studying",
+      "is be studying"
+    ],
+    "answer": "will be studying"
+  },
+  {
+    "id": 99,
+    "category": "Future Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "He will be work late tonight.",
+      "He will be working late tonight.",
+      "He will working late tonight."
+    ],
+    "answer": "He will be working late tonight."
+  },
+  {
+    "id": 100,
+    "category": "Future Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: Will you ___ the car this afternoon?",
+    "options": [
+      "be use",
+      "be using",
+      "using"
+    ],
+    "answer": "be using"
+  },
+  {
+    "id": 101,
+    "category": "Future Perfect Continuous",
+    "type": "gap_fill",
+    "question": "By next June, I ___ (study) English for ten years.",
+    "answer": "will have been studying"
+  },
+  {
+    "id": 102,
+    "category": "Future Perfect Continuous",
+    "type": "gap_fill",
+    "question": "When you arrive, they ___ (wait) for over an hour.",
+    "answer": "will have been waiting"
+  },
+  {
+    "id": 103,
+    "category": "Future Perfect Continuous",
+    "type": "gap_fill",
+    "question": "By the end of this month, she ___ (work) here for five years.",
+    "answer": "will have been working"
+  },
+  {
+    "id": 104,
+    "category": "Future Perfect Continuous",
+    "type": "gap_fill",
+    "question": "Next year, he ___ (live) abroad for a decade.",
+    "answer": "will have been living"
+  },
+  {
+    "id": 105,
+    "category": "Future Perfect Continuous",
+    "type": "gap_fill",
+    "question": "By midnight, we ___ (drive) for more than ten hours.",
+    "answer": "will have been driving"
+  },
+  {
+    "id": 106,
+    "category": "Future Perfect Continuous",
+    "type": "gap_fill",
+    "question": "In two years’ time, they ___ (develop) this product for almost a decade.",
+    "answer": "will have been developing"
+  },
+  {
+    "id": 107,
+    "category": "Future Perfect Continuous",
+    "type": "gap_fill",
+    "question": "By the time the conference starts, we ___ (prepare) the materials for weeks.",
+    "answer": "will have been preparing"
+  },
+  {
+    "id": 108,
+    "category": "Future Perfect Continuous",
+    "type": "gap_fill",
+    "question": "When you retire, you ___ (teach) for over thirty years.",
+    "answer": "will have been teaching"
+  },
+  {
+    "id": 109,
+    "category": "Future Perfect Continuous",
+    "type": "gap_fill",
+    "question": "By 2025, she ___ (research) this topic for more than fifteen years.",
+    "answer": "will have been researching"
+  },
+  {
+    "id": 110,
+    "category": "Future Perfect Continuous",
+    "type": "gap_fill",
+    "question": "In a few hours, he ___ (run) continuously for over four hours.",
+    "answer": "will have been running"
+  },
+  {
+    "id": 111,
+    "category": "Future Perfect Continuous",
+    "type": "rewrite_correct",
+    "question": "By next May, I will study here for three years. (Use Future Perfect Continuous.)",
+    "answer": "By next May, I will have been studying here for three years."
+  },
+  {
+    "id": 112,
+    "category": "Future Perfect Continuous",
+    "type": "rewrite_correct",
+    "question": "Next year, she will work for the company for a decade. (Use Future Perfect Continuous.)",
+    "answer": "Next year, she will have been working for the company for a decade."
+  },
+  {
+    "id": 113,
+    "category": "Future Perfect Continuous",
+    "type": "rewrite_correct",
+    "question": "By the time you arrive, I will wait for two hours. (Use Future Perfect Continuous.)",
+    "answer": "By the time you arrive, I will have been waiting for two hours."
+  },
+  {
+    "id": 114,
+    "category": "Future Perfect Continuous",
+    "type": "rewrite_correct",
+    "question": "In 2026, he will live abroad for twenty years. (Use Future Perfect Continuous.)",
+    "answer": "In 2026, he will have been living abroad for twenty years."
+  },
+  {
+    "id": 115,
+    "category": "Future Perfect Continuous",
+    "type": "rewrite_correct",
+    "question": "By Friday, they will discuss this issue for days. (Use Future Perfect Continuous.)",
+    "answer": "By Friday, they will have been discussing this issue for days."
+  },
+  {
+    "id": 116,
+    "category": "Future Perfect Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: By next month, she ___ here for five years.",
+    "options": [
+      "will work",
+      "will have worked",
+      "will have been working"
+    ],
+    "answer": "will have been working"
+  },
+  {
+    "id": 117,
+    "category": "Future Perfect Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "By 2030, they will have been develop the project for ten years.",
+      "By 2030, they will have been developing the project for ten years.",
+      "By 2030, they will be developing the project for ten years."
+    ],
+    "answer": "By 2030, they will have been developing the project for ten years."
+  },
+  {
+    "id": 118,
+    "category": "Future Perfect Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: When you see him, he ___ for over three hours.",
+    "options": [
+      "will run",
+      "will have been running",
+      "will be run"
+    ],
+    "answer": "will have been running"
+  },
+  {
+    "id": 119,
+    "category": "Future Perfect Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "By then, I will have been study for hours.",
+      "By then, I will have been studying for hours.",
+      "By then, I will be studying for hours."
+    ],
+    "answer": "By then, I will have been studying for hours."
+  },
+  {
+    "id": 120,
+    "category": "Future Perfect Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: By the end of this term, we ___ this topic for several months.",
+    "options": [
+      "will have been discussing",
+      "will be discussing",
+      "have been discussing"
+    ],
+    "answer": "will have been discussing"
+  },
+  {
+    "id": 121,
+    "category": "Future Perfect Simple",
+    "type": "gap_fill",
+    "question": "By tomorrow morning, I ___ (finish) the report.",
+    "answer": "will have finished"
+  },
+  {
+    "id": 122,
+    "category": "Future Perfect Simple",
+    "type": "gap_fill",
+    "question": "They ___ (complete) the project by the end of the year.",
+    "answer": "will have completed"
+  },
+  {
+    "id": 123,
+    "category": "Future Perfect Simple",
+    "type": "gap_fill",
+    "question": "She ___ (graduate) by this time next year.",
+    "answer": "will have graduated"
+  },
+  {
+    "id": 124,
+    "category": "Future Perfect Simple",
+    "type": "gap_fill",
+    "question": "By the time you arrive, we ___ (leave).",
+    "answer": "will have left"
+  },
+  {
+    "id": 125,
+    "category": "Future Perfect Simple",
+    "type": "gap_fill",
+    "question": "He ___ (read) all the required books by June.",
+    "answer": "will have read"
+  },
+  {
+    "id": 126,
+    "category": "Future Perfect Simple",
+    "type": "gap_fill",
+    "question": "In two years’ time, they ___ (build) a new research centre.",
+    "answer": "will have built"
+  },
+  {
+    "id": 127,
+    "category": "Future Perfect Simple",
+    "type": "gap_fill",
+    "question": "By 2030, scientists ___ (discover) new treatments.",
+    "answer": "will have discovered"
+  },
+  {
+    "id": 128,
+    "category": "Future Perfect Simple",
+    "type": "gap_fill",
+    "question": "She ___ (save) enough money to buy a flat by then.",
+    "answer": "will have saved"
+  },
+  {
+    "id": 129,
+    "category": "Future Perfect Simple",
+    "type": "gap_fill",
+    "question": "We ___ (cover) all the main topics by the end of the course.",
+    "answer": "will have covered"
+  },
+  {
+    "id": 130,
+    "category": "Future Perfect Simple",
+    "type": "gap_fill",
+    "question": "By next week, I ___ (send) all the invitations.",
+    "answer": "will have sent"
+  },
+  {
+    "id": 131,
+    "category": "Future Perfect Simple",
+    "type": "rewrite_correct",
+    "question": "By next month, I will finish the book. (Use Future Perfect Simple.)",
+    "answer": "By next month, I will have finished the book."
+  },
+  {
+    "id": 132,
+    "category": "Future Perfect Simple",
+    "type": "rewrite_correct",
+    "question": "She will pass the exam by the end of the year. (Use Future Perfect Simple.)",
+    "answer": "She will have passed the exam by the end of the year."
+  },
+  {
+    "id": 133,
+    "category": "Future Perfect Simple",
+    "type": "rewrite_correct",
+    "question": "By 2025, they will open three new offices. (Use Future Perfect Simple.)",
+    "answer": "By 2025, they will have opened three new offices."
+  },
+  {
+    "id": 134,
+    "category": "Future Perfect Simple",
+    "type": "rewrite_correct",
+    "question": "When you arrive, I will cook dinner. (Use Future Perfect Simple to show completion.)",
+    "answer": "When you arrive, I will have cooked dinner."
+  },
+  {
+    "id": 135,
+    "category": "Future Perfect Simple",
+    "type": "rewrite_correct",
+    "question": "By tomorrow, he will correct all the tests. (Use Future Perfect Simple.)",
+    "answer": "By tomorrow, he will have corrected all the tests."
+  },
+  {
+    "id": 136,
+    "category": "Future Perfect Simple",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: By the time he gets home, we ___ dinner.",
+    "options": [
+      "will cook",
+      "will have cooked",
+      "have cooked"
+    ],
+    "answer": "will have cooked"
+  },
+  {
+    "id": 137,
+    "category": "Future Perfect Simple",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "By June, I will have finish my thesis.",
+      "By June, I will have finished my thesis.",
+      "By June, I will finish my thesis."
+    ],
+    "answer": "By June, I will have finished my thesis."
+  },
+  {
+    "id": 138,
+    "category": "Future Perfect Simple",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: They ___ the bridge by the end of the year.",
+    "options": [
+      "will build",
+      "will have built",
+      "have built"
+    ],
+    "answer": "will have built"
+  },
+  {
+    "id": 139,
+    "category": "Future Perfect Simple",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "By 2030, scientists will have found a cure.",
+      "By 2030, scientists will have been found a cure.",
+      "By 2030, scientists will found a cure."
+    ],
+    "answer": "By 2030, scientists will have found a cure."
+  },
+  {
+    "id": 140,
+    "category": "Future Perfect Simple",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: She ___ enough money by then.",
+    "options": [
+      "will save",
+      "will have saved",
+      "has saved"
+    ],
+    "answer": "will have saved"
+  },
+  {
+    "id": 141,
+    "category": "Future Simple (will)",
+    "type": "gap_fill",
+    "question": "I think it ___ (rain) later this evening.",
+    "answer": "will rain"
+  },
+  {
+    "id": 142,
+    "category": "Future Simple (will)",
+    "type": "gap_fill",
+    "question": "Don’t worry, I ___ (help) you with your homework.",
+    "answer": "will help"
+  },
+  {
+    "id": 143,
+    "category": "Future Simple (will)",
+    "type": "gap_fill",
+    "question": "She ___ (probably / not come) to the meeting.",
+    "answer": "probably won't come"
+  },
+  {
+    "id": 144,
+    "category": "Future Simple (will)",
+    "type": "gap_fill",
+    "question": "I’m sure they ___ (win) the match.",
+    "answer": "will win"
+  },
+  {
+    "id": 145,
+    "category": "Future Simple (will)",
+    "type": "gap_fill",
+    "question": "He ___ (be) 18 next month.",
+    "answer": "will be"
+  },
+  {
+    "id": 146,
+    "category": "Future Simple (will)",
+    "type": "gap_fill",
+    "question": "I ___ (call) you as soon as I arrive.",
+    "answer": "will call"
+  },
+  {
+    "id": 147,
+    "category": "Future Simple (will)",
+    "type": "gap_fill",
+    "question": "We ___ (not start) without you.",
+    "answer": "won't start"
+  },
+  {
+    "id": 148,
+    "category": "Future Simple (will)",
+    "type": "gap_fill",
+    "question": "I don’t think he ___ (agree) with this decision.",
+    "answer": "will agree"
+  },
+  {
+    "id": 149,
+    "category": "Future Simple (will)",
+    "type": "gap_fill",
+    "question": "The train ___ (leave) at 7:45 according to the timetable.",
+    "answer": "will leave"
+  },
+  {
+    "id": 150,
+    "category": "Future Simple (will)",
+    "type": "gap_fill",
+    "question": "I ___ (send) you the details by email.",
+    "answer": "will send"
+  },
+  {
+    "id": 151,
+    "category": "Future Simple (will)",
+    "type": "rewrite_correct",
+    "question": "I am thinking I will to go to the party. (Rewrite the sentence correctly.)",
+    "answer": "I think I will go to the party."
+  },
+  {
+    "id": 152,
+    "category": "Future Simple (will)",
+    "type": "rewrite_correct",
+    "question": "Don’t worry, I am help you. (Rewrite using 'will'.)",
+    "answer": "Don’t worry, I will help you."
+  },
+  {
+    "id": 153,
+    "category": "Future Simple (will)",
+    "type": "rewrite_correct",
+    "question": "Probably he not will come. (Rewrite the sentence correctly.)",
+    "answer": "He probably will not come."
+  },
+  {
+    "id": 154,
+    "category": "Future Simple (will)",
+    "type": "rewrite_correct",
+    "question": "I promise I am call you tomorrow. (Rewrite the sentence correctly.)",
+    "answer": "I promise I will call you tomorrow."
+  },
+  {
+    "id": 155,
+    "category": "Future Simple (will)",
+    "type": "rewrite_correct",
+    "question": "She will goes to university next year. (Rewrite the sentence correctly.)",
+    "answer": "She will go to university next year."
+  },
+  {
+    "id": 156,
+    "category": "Future Simple (will)",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: I think they ___ the competition.",
+    "options": [
+      "will win",
+      "are win",
+      "win"
+    ],
+    "answer": "will win"
+  },
+  {
+    "id": 157,
+    "category": "Future Simple (will)",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "I will to help you.",
+      "I will help you.",
+      "I am will help you."
+    ],
+    "answer": "I will help you."
+  },
+  {
+    "id": 158,
+    "category": "Future Simple (will)",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: Don’t worry, everything ___ fine.",
+    "options": [
+      "will be",
+      "is be",
+      "be"
+    ],
+    "answer": "will be"
+  },
+  {
+    "id": 159,
+    "category": "Future Simple (will)",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "She probably won't coming.",
+      "She probably won't come.",
+      "She not will come."
+    ],
+    "answer": "She probably won't come."
+  },
+  {
+    "id": 160,
+    "category": "Future Simple (will)",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: I ___ you later.",
+    "options": [
+      "call",
+      "am call",
+      "will call"
+    ],
+    "answer": "will call"
+  },
+  {
+    "id": 161,
+    "category": "Gerunds & Infinitives",
+    "type": "gap_fill",
+    "question": "She enjoys ___ (read) historical novels.",
+    "answer": "reading"
+  },
+  {
+    "id": 162,
+    "category": "Gerunds & Infinitives",
+    "type": "gap_fill",
+    "question": "I decided ___ (apply) for the scholarship.",
+    "answer": "to apply"
+  },
+  {
+    "id": 163,
+    "category": "Gerunds & Infinitives",
+    "type": "gap_fill",
+    "question": "He admitted ___ (cheat) in the exam.",
+    "answer": "cheating"
+  },
+  {
+    "id": 164,
+    "category": "Gerunds & Infinitives",
+    "type": "gap_fill",
+    "question": "They are looking forward to ___ (meet) you.",
+    "answer": "meeting"
+  },
+  {
+    "id": 165,
+    "category": "Gerunds & Infinitives",
+    "type": "gap_fill",
+    "question": "She promised ___ (send) me the files by Friday.",
+    "answer": "to send"
+  },
+  {
+    "id": 166,
+    "category": "Gerunds & Infinitives",
+    "type": "gap_fill",
+    "question": "I can’t help ___ (laugh) at his jokes.",
+    "answer": "laughing"
+  },
+  {
+    "id": 167,
+    "category": "Gerunds & Infinitives",
+    "type": "gap_fill",
+    "question": "He refused ___ (take) responsibility for the mistake.",
+    "answer": "to take"
+  },
+  {
+    "id": 168,
+    "category": "Gerunds & Infinitives",
+    "type": "gap_fill",
+    "question": "We managed ___ (finish) the project on time.",
+    "answer": "to finish"
+  },
+  {
+    "id": 169,
+    "category": "Gerunds & Infinitives",
+    "type": "gap_fill",
+    "question": "I miss ___ (travel) with my friends.",
+    "answer": "travelling"
+  },
+  {
+    "id": 170,
+    "category": "Gerunds & Infinitives",
+    "type": "gap_fill",
+    "question": "It’s no use ___ (argue) with him; he never changes his mind.",
+    "answer": "arguing"
+  },
+  {
+    "id": 171,
+    "category": "Gerunds & Infinitives",
+    "type": "rewrite_correct",
+    "question": "She suggested to go for a walk. (Rewrite using a gerund.)",
+    "answer": "She suggested going for a walk."
+  },
+  {
+    "id": 172,
+    "category": "Gerunds & Infinitives",
+    "type": "rewrite_correct",
+    "question": "I look forward to see you soon. (Rewrite the sentence correctly.)",
+    "answer": "I look forward to seeing you soon."
+  },
+  {
+    "id": 173,
+    "category": "Gerunds & Infinitives",
+    "type": "rewrite_correct",
+    "question": "He avoided to answer the question. (Rewrite using a gerund.)",
+    "answer": "He avoided answering the question."
+  },
+  {
+    "id": 174,
+    "category": "Gerunds & Infinitives",
+    "type": "rewrite_correct",
+    "question": "She decided going to London for her studies. (Rewrite using an infinitive.)",
+    "answer": "She decided to go to London for her studies."
+  },
+  {
+    "id": 175,
+    "category": "Gerunds & Infinitives",
+    "type": "rewrite_correct",
+    "question": "He admitted to cheat in the exam. (Rewrite the sentence correctly.)",
+    "answer": "He admitted cheating in the exam."
+  },
+  {
+    "id": 176,
+    "category": "Gerunds & Infinitives",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: I can’t afford ___ a new car.",
+    "options": [
+      "buy",
+      "to buy",
+      "buying"
+    ],
+    "answer": "to buy"
+  },
+  {
+    "id": 177,
+    "category": "Gerunds & Infinitives",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "He suggested to have a break.",
+      "He suggested having a break.",
+      "He suggested have a break."
+    ],
+    "answer": "He suggested having a break."
+  },
+  {
+    "id": 178,
+    "category": "Gerunds & Infinitives",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: She pretended ___ asleep.",
+    "options": [
+      "to be",
+      "being",
+      "be"
+    ],
+    "answer": "to be"
+  },
+  {
+    "id": 179,
+    "category": "Gerunds & Infinitives",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "I’m interested to learn more.",
+      "I’m interested in learning more.",
+      "I’m interested in to learn more."
+    ],
+    "answer": "I’m interested in learning more."
+  },
+  {
+    "id": 180,
+    "category": "Gerunds & Infinitives",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: They agreed ___ us with the project.",
+    "options": [
+      "help",
+      "to help",
+      "helping"
+    ],
+    "answer": "to help"
+  },
+  {
+    "id": 181,
+    "category": "Going To Future",
+    "type": "gap_fill",
+    "question": "I ___ (going) to visit my grandparents this weekend.",
+    "answer": "am going to"
+  },
+  {
+    "id": 182,
+    "category": "Going To Future",
+    "type": "gap_fill",
+    "question": "Look at those clouds; it ___ (rain).",
+    "answer": "is going to rain"
+  },
+  {
+    "id": 183,
+    "category": "Going To Future",
+    "type": "gap_fill",
+    "question": "They ___ (not move) to another city after all.",
+    "answer": "are not going to move"
+  },
+  {
+    "id": 184,
+    "category": "Going To Future",
+    "type": "gap_fill",
+    "question": "She ___ (start) a new job next month.",
+    "answer": "is going to start"
+  },
+  {
+    "id": 185,
+    "category": "Going To Future",
+    "type": "gap_fill",
+    "question": "We ___ (have) a meeting at 3 p.m.",
+    "answer": "are going to have"
+  },
+  {
+    "id": 186,
+    "category": "Going To Future",
+    "type": "gap_fill",
+    "question": "He ___ (study) medicine at university.",
+    "answer": "is going to study"
+  },
+  {
+    "id": 187,
+    "category": "Going To Future",
+    "type": "gap_fill",
+    "question": "I ___ (not buy) that laptop; it’s too expensive.",
+    "answer": "am not going to buy"
+  },
+  {
+    "id": 188,
+    "category": "Going To Future",
+    "type": "gap_fill",
+    "question": "Are you ___ (tell) him the truth?",
+    "answer": "going to tell"
+  },
+  {
+    "id": 189,
+    "category": "Going To Future",
+    "type": "gap_fill",
+    "question": "They ___ (spend) their holidays in Italy this year.",
+    "answer": "are going to spend"
+  },
+  {
+    "id": 190,
+    "category": "Going To Future",
+    "type": "gap_fill",
+    "question": "The glass is on the edge of the table; it ___ (fall).",
+    "answer": "is going to fall"
+  },
+  {
+    "id": 191,
+    "category": "Going To Future",
+    "type": "rewrite_correct",
+    "question": "I go to visit my aunt tomorrow. (Rewrite using 'going to'.)",
+    "answer": "I am going to visit my aunt tomorrow."
+  },
+  {
+    "id": 192,
+    "category": "Going To Future",
+    "type": "rewrite_correct",
+    "question": "She will going to start a new project. (Rewrite the sentence correctly.)",
+    "answer": "She is going to start a new project."
+  },
+  {
+    "id": 193,
+    "category": "Going To Future",
+    "type": "rewrite_correct",
+    "question": "They are go to move house next month. (Rewrite using the correct form.)",
+    "answer": "They are going to move house next month."
+  },
+  {
+    "id": 194,
+    "category": "Going To Future",
+    "type": "rewrite_correct",
+    "question": "Is you going to attend the conference? (Rewrite the sentence correctly.)",
+    "answer": "Are you going to attend the conference?"
+  },
+  {
+    "id": 195,
+    "category": "Going To Future",
+    "type": "rewrite_correct",
+    "question": "He not going to take the exam. (Rewrite the sentence correctly.)",
+    "answer": "He is not going to take the exam."
+  },
+  {
+    "id": 196,
+    "category": "Going To Future",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: She ___ to study abroad next year.",
+    "options": [
+      "is going",
+      "is going to",
+      "going to"
+    ],
+    "answer": "is going to"
+  },
+  {
+    "id": 197,
+    "category": "Going To Future",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "We going to visit them this evening.",
+      "We are going to visit them this evening.",
+      "We are visit them this evening."
+    ],
+    "answer": "We are going to visit them this evening."
+  },
+  {
+    "id": 198,
+    "category": "Going To Future",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: Look at that car! It ___ crash.",
+    "options": [
+      "is going to",
+      "will to",
+      "going"
+    ],
+    "answer": "is going to"
+  },
+  {
+    "id": 199,
+    "category": "Going To Future",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Are you going to to call her?",
+      "Are you going to call her?",
+      "You are going call her?"
+    ],
+    "answer": "Are you going to call her?"
+  },
+  {
+    "id": 200,
+    "category": "Going To Future",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: They ___ buy a new house.",
+    "options": [
+      "are going to",
+      "will going to",
+      "going to"
+    ],
+    "answer": "are going to"
+  },
+  {
+    "id": 201,
+    "category": "Modal Verbs",
+    "type": "gap_fill",
+    "question": "You ___ (must) wear a seatbelt while driving.",
+    "answer": "must"
+  },
+  {
+    "id": 202,
+    "category": "Modal Verbs",
+    "type": "gap_fill",
+    "question": "He ___ (can) speak three foreign languages fluently.",
+    "answer": "can"
+  },
+  {
+    "id": 203,
+    "category": "Modal Verbs",
+    "type": "gap_fill",
+    "question": "They ___ (might) arrive later than expected.",
+    "answer": "might"
+  },
+  {
+    "id": 204,
+    "category": "Modal Verbs",
+    "type": "gap_fill",
+    "question": "You ___ (should) see a doctor about that cough.",
+    "answer": "should"
+  },
+  {
+    "id": 205,
+    "category": "Modal Verbs",
+    "type": "gap_fill",
+    "question": "We ___ (don’t have to) leave yet; we still have plenty of time.",
+    "answer": "don’t have to"
+  },
+  {
+    "id": 206,
+    "category": "Modal Verbs",
+    "type": "gap_fill",
+    "question": "She ___ (can’t) be at home; all the lights are off.",
+    "answer": "can’t"
+  },
+  {
+    "id": 207,
+    "category": "Modal Verbs",
+    "type": "gap_fill",
+    "question": "Employees ___ (have to) wear their ID cards at all times.",
+    "answer": "have to"
+  },
+  {
+    "id": 208,
+    "category": "Modal Verbs",
+    "type": "gap_fill",
+    "question": "He ___ (could) have called to let us know he was late.",
+    "answer": "could"
+  },
+  {
+    "id": 209,
+    "category": "Modal Verbs",
+    "type": "gap_fill",
+    "question": "You ___ (mustn’t) use your phone during the exam.",
+    "answer": "mustn’t"
+  },
+  {
+    "id": 210,
+    "category": "Modal Verbs",
+    "type": "gap_fill",
+    "question": "They ___ (may) have taken the wrong train.",
+    "answer": "may"
+  },
+  {
+    "id": 211,
+    "category": "Modal Verbs",
+    "type": "rewrite_correct",
+    "question": "It’s not necessary that you come early. (Rewrite using ‘have to’.)",
+    "answer": "You don’t have to come early."
+  },
+  {
+    "id": 212,
+    "category": "Modal Verbs",
+    "type": "rewrite_correct",
+    "question": "It is prohibited that students eat in the library. (Rewrite using ‘mustn’t’.)",
+    "answer": "Students mustn’t eat in the library."
+  },
+  {
+    "id": 213,
+    "category": "Modal Verbs",
+    "type": "rewrite_correct",
+    "question": "Maybe she is at home. (Rewrite using ‘might’.)",
+    "answer": "She might be at home."
+  },
+  {
+    "id": 214,
+    "category": "Modal Verbs",
+    "type": "rewrite_correct",
+    "question": "I advise you to talk to your teacher. (Rewrite using ‘should’.)",
+    "answer": "You should talk to your teacher."
+  },
+  {
+    "id": 215,
+    "category": "Modal Verbs",
+    "type": "rewrite_correct",
+    "question": "It’s possible that they forgot the meeting. (Rewrite using ‘may’.)",
+    "answer": "They may have forgotten the meeting."
+  },
+  {
+    "id": 216,
+    "category": "Modal Verbs",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: You ___ cross the street when the light is red.",
+    "options": [
+      "don’t have to",
+      "mustn’t",
+      "might not"
+    ],
+    "answer": "mustn’t"
+  },
+  {
+    "id": 217,
+    "category": "Modal Verbs",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "He cans speak English very well.",
+      "He can speak English very well.",
+      "He can to speak English very well."
+    ],
+    "answer": "He can speak English very well."
+  },
+  {
+    "id": 218,
+    "category": "Modal Verbs",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: She ___ be at work; her car isn’t here.",
+    "options": [
+      "must",
+      "can’t",
+      "should"
+    ],
+    "answer": "can’t"
+  },
+  {
+    "id": 219,
+    "category": "Modal Verbs",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "You should to listen more carefully.",
+      "You should listen more carefully.",
+      "You mustn’t to listen more carefully."
+    ],
+    "answer": "You should listen more carefully."
+  },
+  {
+    "id": 220,
+    "category": "Modal Verbs",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: We ___ finish this by Friday, it’s the deadline.",
+    "options": [
+      "must",
+      "might",
+      "could"
+    ],
+    "answer": "must"
+  },
+  {
+    "id": 221,
+    "category": "Passive Voice",
+    "type": "gap_fill",
+    "question": "The report ___ (write) by the end of the day.",
+    "answer": "will be written"
+  },
+  {
+    "id": 222,
+    "category": "Passive Voice",
+    "type": "gap_fill",
+    "question": "The new bridge ___ (build) last year.",
+    "answer": "was built"
+  },
+  {
+    "id": 223,
+    "category": "Passive Voice",
+    "type": "gap_fill",
+    "question": "This book ___ (translate) into several languages.",
+    "answer": "has been translated"
+  },
+  {
+    "id": 224,
+    "category": "Passive Voice",
+    "type": "gap_fill",
+    "question": "All the documents ___ (sign) before the meeting.",
+    "answer": "had been signed"
+  },
+  {
+    "id": 225,
+    "category": "Passive Voice",
+    "type": "gap_fill",
+    "question": "The tickets ___ (sell) online only.",
+    "answer": "are sold"
+  },
+  {
+    "id": 226,
+    "category": "Passive Voice",
+    "type": "gap_fill",
+    "question": "The museum ___ (visit) by thousands of tourists every year.",
+    "answer": "is visited"
+  },
+  {
+    "id": 227,
+    "category": "Passive Voice",
+    "type": "gap_fill",
+    "question": "The mistake ___ (discover) during the audit.",
+    "answer": "was discovered"
+  },
+  {
+    "id": 228,
+    "category": "Passive Voice",
+    "type": "gap_fill",
+    "question": "The results ___ (announce) tomorrow.",
+    "answer": "will be announced"
+  },
+  {
+    "id": 229,
+    "category": "Passive Voice",
+    "type": "gap_fill",
+    "question": "The problem ___ (already / solve) when we arrived.",
+    "answer": "had already been solved"
+  },
+  {
+    "id": 230,
+    "category": "Passive Voice",
+    "type": "gap_fill",
+    "question": "These products ___ (manufacture) in Germany.",
+    "answer": "are manufactured"
+  },
+  {
+    "id": 231,
+    "category": "Passive Voice",
+    "type": "rewrite_correct",
+    "question": "They will announce the results tomorrow. (Rewrite in the passive.)",
+    "answer": "The results will be announced tomorrow."
+  },
+  {
+    "id": 232,
+    "category": "Passive Voice",
+    "type": "rewrite_correct",
+    "question": "Someone has stolen my bag. (Rewrite in the passive.)",
+    "answer": "My bag has been stolen."
+  },
+  {
+    "id": 233,
+    "category": "Passive Voice",
+    "type": "rewrite_correct",
+    "question": "They are building a new hospital in this area. (Rewrite in the passive.)",
+    "answer": "A new hospital is being built in this area."
+  },
+  {
+    "id": 234,
+    "category": "Passive Voice",
+    "type": "rewrite_correct",
+    "question": "The manager signed the contract yesterday. (Rewrite in the passive.)",
+    "answer": "The contract was signed yesterday."
+  },
+  {
+    "id": 235,
+    "category": "Passive Voice",
+    "type": "rewrite_correct",
+    "question": "They had already repaired the car when we arrived. (Rewrite in the passive.)",
+    "answer": "The car had already been repaired when we arrived."
+  },
+  {
+    "id": 236,
+    "category": "Passive Voice",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct passive form: The letter ___ yesterday.",
+    "options": [
+      "was sent",
+      "sent",
+      "has sent"
+    ],
+    "answer": "was sent"
+  },
+  {
+    "id": 237,
+    "category": "Passive Voice",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "The project was completed by the team last week.",
+      "The project completed by the team last week.",
+      "The project has completed by the team last week."
+    ],
+    "answer": "The project was completed by the team last week."
+  },
+  {
+    "id": 238,
+    "category": "Passive Voice",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: This decision ___ by the board tomorrow.",
+    "options": [
+      "will be made",
+      "will made",
+      "is made"
+    ],
+    "answer": "will be made"
+  },
+  {
+    "id": 239,
+    "category": "Passive Voice",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "The new rules are being introduce next month.",
+      "The new rules are being introduced next month.",
+      "The new rules are introduced next month being."
+    ],
+    "answer": "The new rules are being introduced next month."
+  },
+  {
+    "id": 240,
+    "category": "Passive Voice",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: The problem ___ already ___ by our technicians.",
+    "options": [
+      "was / solving",
+      "has been / solved",
+      "is / solved"
+    ],
+    "answer": "has been / solved"
+  },
+  {
+    "id": 241,
+    "category": "Past Continuous",
+    "type": "gap_fill",
+    "question": "I ___ (read) when you called me last night.",
+    "answer": "was reading"
+  },
+  {
+    "id": 242,
+    "category": "Past Continuous",
+    "type": "gap_fill",
+    "question": "They ___ (play) football at 5 p.m. yesterday.",
+    "answer": "were playing"
+  },
+  {
+    "id": 243,
+    "category": "Past Continuous",
+    "type": "gap_fill",
+    "question": "While she ___ (cook), he was setting the table.",
+    "answer": "was cooking"
+  },
+  {
+    "id": 244,
+    "category": "Past Continuous",
+    "type": "gap_fill",
+    "question": "It ___ (rain) heavily when we left the house.",
+    "answer": "was raining"
+  },
+  {
+    "id": 245,
+    "category": "Past Continuous",
+    "type": "gap_fill",
+    "question": "We ___ (not listen) when the teacher asked the question.",
+    "answer": "weren't listening"
+  },
+  {
+    "id": 246,
+    "category": "Past Continuous",
+    "type": "gap_fill",
+    "question": "He ___ (talk) on the phone when I entered the room.",
+    "answer": "was talking"
+  },
+  {
+    "id": 247,
+    "category": "Past Continuous",
+    "type": "gap_fill",
+    "question": "The students ___ (still / write) when the bell rang.",
+    "answer": "were still writing"
+  },
+  {
+    "id": 248,
+    "category": "Past Continuous",
+    "type": "gap_fill",
+    "question": "I ___ (walk) home when I met an old friend.",
+    "answer": "was walking"
+  },
+  {
+    "id": 249,
+    "category": "Past Continuous",
+    "type": "gap_fill",
+    "question": "They ___ (not pay) attention during the presentation.",
+    "answer": "weren't paying"
+  },
+  {
+    "id": 250,
+    "category": "Past Continuous",
+    "type": "gap_fill",
+    "question": "What ___ you ___ (do) at this time yesterday?",
+    "answer": "were you doing"
+  },
+  {
+    "id": 251,
+    "category": "Past Continuous",
+    "type": "rewrite_correct",
+    "question": "I watched TV when you were calling. (Use Past Continuous correctly.)",
+    "answer": "I was watching TV when you called."
+  },
+  {
+    "id": 252,
+    "category": "Past Continuous",
+    "type": "rewrite_correct",
+    "question": "When I arrived, they played tennis. (Emphasise the action in progress.)",
+    "answer": "When I arrived, they were playing tennis."
+  },
+  {
+    "id": 253,
+    "category": "Past Continuous",
+    "type": "rewrite_correct",
+    "question": "While she cooked, he watched TV. (Use Past Continuous for both actions.)",
+    "answer": "While she was cooking, he was watching TV."
+  },
+  {
+    "id": 254,
+    "category": "Past Continuous",
+    "type": "rewrite_correct",
+    "question": "It rained when we left the house. (Emphasise the background action.)",
+    "answer": "It was raining when we left the house."
+  },
+  {
+    "id": 255,
+    "category": "Past Continuous",
+    "type": "rewrite_correct",
+    "question": "They talked loudly when the teacher entered. (Use Past Continuous.)",
+    "answer": "They were talking loudly when the teacher entered."
+  },
+  {
+    "id": 256,
+    "category": "Past Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: I ___ when you knocked on the door.",
+    "options": [
+      "worked",
+      "was working",
+      "am working"
+    ],
+    "answer": "was working"
+  },
+  {
+    "id": 257,
+    "category": "Past Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "They was playing cards when I arrived.",
+      "They were playing cards when I arrived.",
+      "They played cards when I was arriving."
+    ],
+    "answer": "They were playing cards when I arrived."
+  },
+  {
+    "id": 258,
+    "category": "Past Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: While she ___, I was reading.",
+    "options": [
+      "cooked",
+      "was cooking",
+      "is cooking"
+    ],
+    "answer": "was cooking"
+  },
+  {
+    "id": 259,
+    "category": "Past Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "It was snowing when we left.",
+      "It snowed when we were leaving.",
+      "It was snow when we left."
+    ],
+    "answer": "It was snowing when we left."
+  },
+  {
+    "id": 260,
+    "category": "Past Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: What ___ you ___ at 9 p.m. last night?",
+    "options": [
+      "were / doing",
+      "was / doing",
+      "did / doing"
+    ],
+    "answer": "were / doing"
+  },
+  {
+    "id": 261,
+    "category": "Past Perfect Continuous",
+    "type": "gap_fill",
+    "question": "She was exhausted because she ___ (study) all night.",
+    "answer": "had been studying"
+  },
+  {
+    "id": 262,
+    "category": "Past Perfect Continuous",
+    "type": "gap_fill",
+    "question": "They ___ (wait) for more than an hour when the bus finally arrived.",
+    "answer": "had been waiting"
+  },
+  {
+    "id": 263,
+    "category": "Past Perfect Continuous",
+    "type": "gap_fill",
+    "question": "It ___ (rain) for hours, so the streets were flooded.",
+    "answer": "had been raining"
+  },
+  {
+    "id": 264,
+    "category": "Past Perfect Continuous",
+    "type": "gap_fill",
+    "question": "He ___ (work) in the company for ten years before he changed jobs.",
+    "answer": "had been working"
+  },
+  {
+    "id": 265,
+    "category": "Past Perfect Continuous",
+    "type": "gap_fill",
+    "question": "We ___ (drive) for six hours before we stopped to rest.",
+    "answer": "had been driving"
+  },
+  {
+    "id": 266,
+    "category": "Past Perfect Continuous",
+    "type": "gap_fill",
+    "question": "She ___ (practice) the piano for months before the concert.",
+    "answer": "had been practicing"
+  },
+  {
+    "id": 267,
+    "category": "Past Perfect Continuous",
+    "type": "gap_fill",
+    "question": "They were tired because they ___ (walk) all day.",
+    "answer": "had been walking"
+  },
+  {
+    "id": 268,
+    "category": "Past Perfect Continuous",
+    "type": "gap_fill",
+    "question": "The children ___ (play) outside, so they were covered in mud.",
+    "answer": "had been playing"
+  },
+  {
+    "id": 269,
+    "category": "Past Perfect Continuous",
+    "type": "gap_fill",
+    "question": "He ___ (look) for a job for a long time before he finally found one.",
+    "answer": "had been looking"
+  },
+  {
+    "id": 270,
+    "category": "Past Perfect Continuous",
+    "type": "gap_fill",
+    "question": "By the time we met, she ___ (live) abroad for several years.",
+    "answer": "had been living"
+  },
+  {
+    "id": 271,
+    "category": "Past Perfect Continuous",
+    "type": "rewrite_correct",
+    "question": "She was tired because she studied all night. (Use Past Perfect Continuous.)",
+    "answer": "She was tired because she had been studying all night."
+  },
+  {
+    "id": 272,
+    "category": "Past Perfect Continuous",
+    "type": "rewrite_correct",
+    "question": "They waited for an hour before the train arrived. (Use Past Perfect Continuous.)",
+    "answer": "They had been waiting for an hour before the train arrived."
+  },
+  {
+    "id": 273,
+    "category": "Past Perfect Continuous",
+    "type": "rewrite_correct",
+    "question": "He worked in London for five years when I met him. (Use Past Perfect Continuous.)",
+    "answer": "He had been working in London for five years when I met him."
+  },
+  {
+    "id": 274,
+    "category": "Past Perfect Continuous",
+    "type": "rewrite_correct",
+    "question": "It rained all day, so the streets were wet. (Use Past Perfect Continuous.)",
+    "answer": "It had been raining all day, so the streets were wet."
+  },
+  {
+    "id": 275,
+    "category": "Past Perfect Continuous",
+    "type": "rewrite_correct",
+    "question": "She practiced the violin for months before the exam. (Use Past Perfect Continuous.)",
+    "answer": "She had been practicing the violin for months before the exam."
+  },
+  {
+    "id": 276,
+    "category": "Past Perfect Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: They were tired because they ___ all day.",
+    "options": [
+      "walked",
+      "had walked",
+      "had been walking"
+    ],
+    "answer": "had been walking"
+  },
+  {
+    "id": 277,
+    "category": "Past Perfect Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "She had been study English for years before she moved.",
+      "She had been studying English for years before she moved.",
+      "She has been studying English for years before she moved."
+    ],
+    "answer": "She had been studying English for years before she moved."
+  },
+  {
+    "id": 278,
+    "category": "Past Perfect Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: It ___ for hours before the sun came out.",
+    "options": [
+      "had rained",
+      "had been raining",
+      "was raining"
+    ],
+    "answer": "had been raining"
+  },
+  {
+    "id": 279,
+    "category": "Past Perfect Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "He had been work there for a decade.",
+      "He had been working there for a decade.",
+      "He was been working there for a decade."
+    ],
+    "answer": "He had been working there for a decade."
+  },
+  {
+    "id": 280,
+    "category": "Past Perfect Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: By the time we arrived, they ___ for over an hour.",
+    "options": [
+      "had waited",
+      "had been waiting",
+      "were waiting"
+    ],
+    "answer": "had been waiting"
+  },
+  {
+    "id": 281,
+    "category": "Past Perfect Simple",
+    "type": "gap_fill",
+    "question": "By the time we arrived, the film ___ (already / start).",
+    "answer": "had already started"
+  },
+  {
+    "id": 282,
+    "category": "Past Perfect Simple",
+    "type": "gap_fill",
+    "question": "She ___ (never / see) the sea before that summer.",
+    "answer": "had never seen"
+  },
+  {
+    "id": 283,
+    "category": "Past Perfect Simple",
+    "type": "gap_fill",
+    "question": "They ___ (finish) their homework before they went out.",
+    "answer": "had finished"
+  },
+  {
+    "id": 284,
+    "category": "Past Perfect Simple",
+    "type": "gap_fill",
+    "question": "He was nervous because he ___ (not prepare) properly.",
+    "answer": "had not prepared"
+  },
+  {
+    "id": 285,
+    "category": "Past Perfect Simple",
+    "type": "gap_fill",
+    "question": "We ___ (just / leave) when it started to rain.",
+    "answer": "had just left"
+  },
+  {
+    "id": 286,
+    "category": "Past Perfect Simple",
+    "type": "gap_fill",
+    "question": "She ___ (meet) him once before the conference.",
+    "answer": "had met"
+  },
+  {
+    "id": 287,
+    "category": "Past Perfect Simple",
+    "type": "gap_fill",
+    "question": "After he ___ (lose) his job, he decided to move abroad.",
+    "answer": "had lost"
+  },
+  {
+    "id": 288,
+    "category": "Past Perfect Simple",
+    "type": "gap_fill",
+    "question": "The teacher checked the test after everyone ___ (hand) it in.",
+    "answer": "had handed"
+  },
+  {
+    "id": 289,
+    "category": "Past Perfect Simple",
+    "type": "gap_fill",
+    "question": "They ___ (already / eat) when we arrived at the restaurant.",
+    "answer": "had already eaten"
+  },
+  {
+    "id": 290,
+    "category": "Past Perfect Simple",
+    "type": "gap_fill",
+    "question": "I was surprised because I ___ (forget) about the appointment.",
+    "answer": "had forgotten"
+  },
+  {
+    "id": 291,
+    "category": "Past Perfect Simple",
+    "type": "rewrite_correct",
+    "question": "When we arrived, the show already started. (Use Past Perfect Simple.)",
+    "answer": "When we arrived, the show had already started."
+  },
+  {
+    "id": 292,
+    "category": "Past Perfect Simple",
+    "type": "rewrite_correct",
+    "question": "She was sad because she didn’t passed the exam. (Use Past Perfect Simple.)",
+    "answer": "She was sad because she hadn’t passed the exam."
+  },
+  {
+    "id": 293,
+    "category": "Past Perfect Simple",
+    "type": "rewrite_correct",
+    "question": "After he finished his homework, he watched TV. (Use Past Perfect Simple for the first action.)",
+    "answer": "After he had finished his homework, he watched TV."
+  },
+  {
+    "id": 294,
+    "category": "Past Perfect Simple",
+    "type": "rewrite_correct",
+    "question": "He couldn’t enter because he lost his key. (Use Past Perfect Simple.)",
+    "answer": "He couldn’t enter because he had lost his key."
+  },
+  {
+    "id": 295,
+    "category": "Past Perfect Simple",
+    "type": "rewrite_correct",
+    "question": "I felt nervous because I didn’t prepared my presentation. (Use Past Perfect Simple.)",
+    "answer": "I felt nervous because I hadn’t prepared my presentation."
+  },
+  {
+    "id": 296,
+    "category": "Past Perfect Simple",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: By the time we got there, they ___ home.",
+    "options": [
+      "went",
+      "had gone",
+      "have gone"
+    ],
+    "answer": "had gone"
+  },
+  {
+    "id": 297,
+    "category": "Past Perfect Simple",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "She had finished her work before she left.",
+      "She finished her work before she had left.",
+      "She has finished her work before she left."
+    ],
+    "answer": "She had finished her work before she left."
+  },
+  {
+    "id": 298,
+    "category": "Past Perfect Simple",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: He was tired because he ___ all night.",
+    "options": [
+      "had worked",
+      "worked",
+      "was worked"
+    ],
+    "answer": "had worked"
+  },
+  {
+    "id": 299,
+    "category": "Past Perfect Simple",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "They had already eaten when we arrived.",
+      "They already had eaten when we arrived.",
+      "They had eaten already when we was arriving."
+    ],
+    "answer": "They had already eaten when we arrived."
+  },
+  {
+    "id": 300,
+    "category": "Past Perfect Simple",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: I ___ the book before I saw the film.",
+    "options": [
+      "had read",
+      "read",
+      "was reading"
+    ],
+    "answer": "had read"
+  },
+  {
+    "id": 301,
+    "category": "Past Simple",
+    "type": "gap_fill",
+    "question": "I ___ (visit) my grandparents last weekend.",
+    "answer": "visited"
+  },
+  {
+    "id": 302,
+    "category": "Past Simple",
+    "type": "gap_fill",
+    "question": "She ___ (not understand) the question.",
+    "answer": "did not understand"
+  },
+  {
+    "id": 303,
+    "category": "Past Simple",
+    "type": "gap_fill",
+    "question": "They ___ (go) to Italy two years ago.",
+    "answer": "went"
+  },
+  {
+    "id": 304,
+    "category": "Past Simple",
+    "type": "gap_fill",
+    "question": "We ___ (meet) at a conference in 2019.",
+    "answer": "met"
+  },
+  {
+    "id": 305,
+    "category": "Past Simple",
+    "type": "gap_fill",
+    "question": "He ___ (buy) a new car yesterday.",
+    "answer": "bought"
+  },
+  {
+    "id": 306,
+    "category": "Past Simple",
+    "type": "gap_fill",
+    "question": "The film ___ (start) at eight o’clock.",
+    "answer": "started"
+  },
+  {
+    "id": 307,
+    "category": "Past Simple",
+    "type": "gap_fill",
+    "question": "I ___ (lose) my keys and couldn’t get into the house.",
+    "answer": "lost"
+  },
+  {
+    "id": 308,
+    "category": "Past Simple",
+    "type": "gap_fill",
+    "question": "She ___ (study) law at university.",
+    "answer": "studied"
+  },
+  {
+    "id": 309,
+    "category": "Past Simple",
+    "type": "gap_fill",
+    "question": "They ___ (not arrive) on time for the meeting.",
+    "answer": "did not arrive"
+  },
+  {
+    "id": 310,
+    "category": "Past Simple",
+    "type": "gap_fill",
+    "question": "He ___ (win) the competition last year.",
+    "answer": "won"
+  },
+  {
+    "id": 311,
+    "category": "Past Simple",
+    "type": "rewrite_correct",
+    "question": "I have visited London last year. (Rewrite using Past Simple.)",
+    "answer": "I visited London last year."
+  },
+  {
+    "id": 312,
+    "category": "Past Simple",
+    "type": "rewrite_correct",
+    "question": "She didn’t went to the party. (Rewrite the sentence correctly.)",
+    "answer": "She didn’t go to the party."
+  },
+  {
+    "id": 313,
+    "category": "Past Simple",
+    "type": "rewrite_correct",
+    "question": "They didn’t knew the answer. (Rewrite the sentence correctly.)",
+    "answer": "They didn’t know the answer."
+  },
+  {
+    "id": 314,
+    "category": "Past Simple",
+    "type": "rewrite_correct",
+    "question": "He buyed a new phone yesterday. (Rewrite the sentence correctly.)",
+    "answer": "He bought a new phone yesterday."
+  },
+  {
+    "id": 315,
+    "category": "Past Simple",
+    "type": "rewrite_correct",
+    "question": "We was late for school. (Rewrite the sentence correctly.)",
+    "answer": "We were late for school."
+  },
+  {
+    "id": 316,
+    "category": "Past Simple",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: They ___ to the cinema last night.",
+    "options": [
+      "go",
+      "went",
+      "gone"
+    ],
+    "answer": "went"
+  },
+  {
+    "id": 317,
+    "category": "Past Simple",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "I didn’t saw him yesterday.",
+      "I didn’t see him yesterday.",
+      "I don’t saw him yesterday."
+    ],
+    "answer": "I didn’t see him yesterday."
+  },
+  {
+    "id": 318,
+    "category": "Past Simple",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: She ___ the exam two weeks ago.",
+    "options": [
+      "passed",
+      "has passed",
+      "was passing"
+    ],
+    "answer": "passed"
+  },
+  {
+    "id": 319,
+    "category": "Past Simple",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "We were finished the project yesterday.",
+      "We finished the project yesterday.",
+      "We have finished the project yesterday."
+    ],
+    "answer": "We finished the project yesterday."
+  },
+  {
+    "id": 320,
+    "category": "Past Simple",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: He ___ his leg while he was skiing.",
+    "options": [
+      "broke",
+      "has broken",
+      "was breaking"
+    ],
+    "answer": "broke"
+  },
+  {
+    "id": 321,
+    "category": "Prepositions",
+    "type": "gap_fill",
+    "question": "I was born ___ 2006, ___ May 5th.",
+    "answer": "in, on"
+  },
+  {
+    "id": 322,
+    "category": "Prepositions",
+    "type": "gap_fill",
+    "question": "We usually have lunch ___ noon.",
+    "answer": "at"
+  },
+  {
+    "id": 323,
+    "category": "Prepositions",
+    "type": "gap_fill",
+    "question": "She lives ___ a small village ___ the mountains.",
+    "answer": "in, in"
+  },
+  {
+    "id": 324,
+    "category": "Prepositions",
+    "type": "gap_fill",
+    "question": "He is very good ___ math but afraid ___ spiders.",
+    "answer": "at, of"
+  },
+  {
+    "id": 325,
+    "category": "Prepositions",
+    "type": "gap_fill",
+    "question": "They arrived ___ the airport just ___ time.",
+    "answer": "at, in"
+  },
+  {
+    "id": 326,
+    "category": "Prepositions",
+    "type": "gap_fill",
+    "question": "The book is ___ the table, right ___ you.",
+    "answer": "on, in front of"
+  },
+  {
+    "id": 327,
+    "category": "Prepositions",
+    "type": "gap_fill",
+    "question": "We walked ___ the park and then ___ the river.",
+    "answer": "through, along"
+  },
+  {
+    "id": 328,
+    "category": "Prepositions",
+    "type": "gap_fill",
+    "question": "She is responsible ___ organising the event.",
+    "answer": "for"
+  },
+  {
+    "id": 329,
+    "category": "Prepositions",
+    "type": "gap_fill",
+    "question": "He apologized ___ being late ___ the meeting.",
+    "answer": "for, for"
+  },
+  {
+    "id": 330,
+    "category": "Prepositions",
+    "type": "gap_fill",
+    "question": "They are interested ___ applying ___ the programme.",
+    "answer": "in, for"
+  },
+  {
+    "id": 331,
+    "category": "Prepositions",
+    "type": "rewrite_correct",
+    "question": "We will meet in Monday at the afternoon. (Rewrite the sentence correctly.)",
+    "answer": "We will meet on Monday in the afternoon."
+  },
+  {
+    "id": 332,
+    "category": "Prepositions",
+    "type": "rewrite_correct",
+    "question": "He is married with a doctor. (Rewrite the sentence correctly.)",
+    "answer": "He is married to a doctor."
+  },
+  {
+    "id": 333,
+    "category": "Prepositions",
+    "type": "rewrite_correct",
+    "question": "She is good in playing the piano. (Rewrite the sentence correctly.)",
+    "answer": "She is good at playing the piano."
+  },
+  {
+    "id": 334,
+    "category": "Prepositions",
+    "type": "rewrite_correct",
+    "question": "They are waiting you at the station. (Rewrite the sentence correctly.)",
+    "answer": "They are waiting for you at the station."
+  },
+  {
+    "id": 335,
+    "category": "Prepositions",
+    "type": "rewrite_correct",
+    "question": "I’m looking forward for see you. (Rewrite the sentence correctly.)",
+    "answer": "I’m looking forward to seeing you."
+  },
+  {
+    "id": 336,
+    "category": "Prepositions",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: We arrived ___ the station ___ time.",
+    "options": [
+      "to / in",
+      "at / on",
+      "at / in"
+    ],
+    "answer": "at / in"
+  },
+  {
+    "id": 337,
+    "category": "Prepositions",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "He is responsible of the project.",
+      "He is responsible for the project.",
+      "He is responsible on the project."
+    ],
+    "answer": "He is responsible for the project."
+  },
+  {
+    "id": 338,
+    "category": "Prepositions",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: She is afraid ___ flying.",
+    "options": [
+      "of",
+      "from",
+      "for"
+    ],
+    "answer": "of"
+  },
+  {
+    "id": 339,
+    "category": "Prepositions",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "They are interested in apply for the job.",
+      "They are interested in applying for the job.",
+      "They are interested to applying for the job."
+    ],
+    "answer": "They are interested in applying for the job."
+  },
+  {
+    "id": 340,
+    "category": "Prepositions",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: The keys are ___ the drawer.",
+    "options": [
+      "in",
+      "on",
+      "at"
+    ],
+    "answer": "in"
+  },
+  {
+    "id": 341,
+    "category": "Present Continuous",
+    "type": "gap_fill",
+    "question": "Be quiet! The students ___ (write) a test.",
+    "answer": "are writing"
+  },
+  {
+    "id": 342,
+    "category": "Present Continuous",
+    "type": "gap_fill",
+    "question": "She ___ (not listen) to the teacher at the moment.",
+    "answer": "is not listening"
+  },
+  {
+    "id": 343,
+    "category": "Present Continuous",
+    "type": "gap_fill",
+    "question": "I ___ (study) for my exam right now.",
+    "answer": "am studying"
+  },
+  {
+    "id": 344,
+    "category": "Present Continuous",
+    "type": "gap_fill",
+    "question": "They ___ (work) on a new project this week.",
+    "answer": "are working"
+  },
+  {
+    "id": 345,
+    "category": "Present Continuous",
+    "type": "gap_fill",
+    "question": "Who ___ (sit) in my seat?",
+    "answer": "is sitting"
+  },
+  {
+    "id": 346,
+    "category": "Present Continuous",
+    "type": "gap_fill",
+    "question": "Prices ___ (rise) very quickly these days.",
+    "answer": "are rising"
+  },
+  {
+    "id": 347,
+    "category": "Present Continuous",
+    "type": "gap_fill",
+    "question": "We ___ (not travel) anywhere this summer.",
+    "answer": "are not travelling"
+  },
+  {
+    "id": 348,
+    "category": "Present Continuous",
+    "type": "gap_fill",
+    "question": "Why ___ you ___ (laugh)?",
+    "answer": "are you laughing"
+  },
+  {
+    "id": 349,
+    "category": "Present Continuous",
+    "type": "gap_fill",
+    "question": "He ___ (stay) with his cousins while his flat is being renovated.",
+    "answer": "is staying"
+  },
+  {
+    "id": 350,
+    "category": "Present Continuous",
+    "type": "gap_fill",
+    "question": "Listen! Someone ___ (knock) at the door.",
+    "answer": "is knocking"
+  },
+  {
+    "id": 351,
+    "category": "Present Continuous",
+    "type": "rewrite_correct",
+    "question": "Right now I study for my exam. (Use Present Continuous.)",
+    "answer": "Right now I am studying for my exam."
+  },
+  {
+    "id": 352,
+    "category": "Present Continuous",
+    "type": "rewrite_correct",
+    "question": "She is always complain about her job. (Rewrite the sentence correctly.)",
+    "answer": "She is always complaining about her job."
+  },
+  {
+    "id": 353,
+    "category": "Present Continuous",
+    "type": "rewrite_correct",
+    "question": "They work on a new project this month. (Use Present Continuous.)",
+    "answer": "They are working on a new project this month."
+  },
+  {
+    "id": 354,
+    "category": "Present Continuous",
+    "type": "rewrite_correct",
+    "question": "At the moment he play tennis with his brother. (Rewrite the sentence correctly.)",
+    "answer": "At the moment he is playing tennis with his brother."
+  },
+  {
+    "id": 355,
+    "category": "Present Continuous",
+    "type": "rewrite_correct",
+    "question": "Why you are talking so loudly? (Rewrite the sentence correctly.)",
+    "answer": "Why are you talking so loudly?"
+  },
+  {
+    "id": 356,
+    "category": "Present Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: She ___ to her favourite song at the moment.",
+    "options": [
+      "listens",
+      "is listening",
+      "listen"
+    ],
+    "answer": "is listening"
+  },
+  {
+    "id": 357,
+    "category": "Present Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "I am go to the library now.",
+      "I am going to the library now.",
+      "I going to the library now."
+    ],
+    "answer": "I am going to the library now."
+  },
+  {
+    "id": 358,
+    "category": "Present Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: They ___ on the project this week.",
+    "options": [
+      "work",
+      "are working",
+      "works"
+    ],
+    "answer": "are working"
+  },
+  {
+    "id": 359,
+    "category": "Present Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "He is stay with his parents this month.",
+      "He is staying with his parents this month.",
+      "He staying with his parents this month."
+    ],
+    "answer": "He is staying with his parents this month."
+  },
+  {
+    "id": 360,
+    "category": "Present Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: Why ___ you ___?",
+    "options": [
+      "do / cry",
+      "are / crying",
+      "are / cry"
+    ],
+    "answer": "are / crying"
+  },
+  {
+    "id": 361,
+    "category": "Present Perfect Continuous",
+    "type": "gap_fill",
+    "question": "She is tired because she ___ (study) all day.",
+    "answer": "has been studying"
+  },
+  {
+    "id": 362,
+    "category": "Present Perfect Continuous",
+    "type": "gap_fill",
+    "question": "They ___ (wait) for you for over an hour.",
+    "answer": "have been waiting"
+  },
+  {
+    "id": 363,
+    "category": "Present Perfect Continuous",
+    "type": "gap_fill",
+    "question": "I ___ (work) on this essay since early morning.",
+    "answer": "have been working"
+  },
+  {
+    "id": 364,
+    "category": "Present Perfect Continuous",
+    "type": "gap_fill",
+    "question": "He ___ (live) in this city for ten years.",
+    "answer": "has been living"
+  },
+  {
+    "id": 365,
+    "category": "Present Perfect Continuous",
+    "type": "gap_fill",
+    "question": "We ___ (try) to contact you all week.",
+    "answer": "have been trying"
+  },
+  {
+    "id": 366,
+    "category": "Present Perfect Continuous",
+    "type": "gap_fill",
+    "question": "It ___ (rain) for hours; the streets are flooded.",
+    "answer": "has been raining"
+  },
+  {
+    "id": 367,
+    "category": "Present Perfect Continuous",
+    "type": "gap_fill",
+    "question": "They ___ (discuss) this issue for a long time.",
+    "answer": "have been discussing"
+  },
+  {
+    "id": 368,
+    "category": "Present Perfect Continuous",
+    "type": "gap_fill",
+    "question": "How long ___ you ___ (study) English?",
+    "answer": "have you been studying"
+  },
+  {
+    "id": 369,
+    "category": "Present Perfect Continuous",
+    "type": "gap_fill",
+    "question": "She ___ (look) for a job since she graduated.",
+    "answer": "has been looking"
+  },
+  {
+    "id": 370,
+    "category": "Present Perfect Continuous",
+    "type": "gap_fill",
+    "question": "We ___ (not pay) attention, so we don’t understand the task.",
+    "answer": "have not been paying"
+  },
+  {
+    "id": 371,
+    "category": "Present Perfect Continuous",
+    "type": "rewrite_correct",
+    "question": "I am studying English for three years. (Use Present Perfect Continuous.)",
+    "answer": "I have been studying English for three years."
+  },
+  {
+    "id": 372,
+    "category": "Present Perfect Continuous",
+    "type": "rewrite_correct",
+    "question": "She is waiting here since 8 o’clock. (Use Present Perfect Continuous.)",
+    "answer": "She has been waiting here since 8 o’clock."
+  },
+  {
+    "id": 373,
+    "category": "Present Perfect Continuous",
+    "type": "rewrite_correct",
+    "question": "They are working on the project all week. (Use Present Perfect Continuous.)",
+    "answer": "They have been working on the project all week."
+  },
+  {
+    "id": 374,
+    "category": "Present Perfect Continuous",
+    "type": "rewrite_correct",
+    "question": "He is looking for a new flat for months. (Use Present Perfect Continuous.)",
+    "answer": "He has been looking for a new flat for months."
+  },
+  {
+    "id": 375,
+    "category": "Present Perfect Continuous",
+    "type": "rewrite_correct",
+    "question": "We are talking about this problem for too long. (Use Present Perfect Continuous.)",
+    "answer": "We have been talking about this problem for too long."
+  },
+  {
+    "id": 376,
+    "category": "Present Perfect Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: She ___ for the exam all day.",
+    "options": [
+      "studies",
+      "has been studying",
+      "has studied"
+    ],
+    "answer": "has been studying"
+  },
+  {
+    "id": 377,
+    "category": "Present Perfect Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "They have been wait for you since six.",
+      "They have been waiting for you since six.",
+      "They are been waiting for you since six."
+    ],
+    "answer": "They have been waiting for you since six."
+  },
+  {
+    "id": 378,
+    "category": "Present Perfect Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: How long ___ here?",
+    "options": [
+      "have you been working",
+      "are you working",
+      "do you work"
+    ],
+    "answer": "have you been working"
+  },
+  {
+    "id": 379,
+    "category": "Present Perfect Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "It has been raining since hours.",
+      "It has been raining for hours.",
+      "It is raining since hours."
+    ],
+    "answer": "It has been raining for hours."
+  },
+  {
+    "id": 380,
+    "category": "Present Perfect Continuous",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: We ___ about this issue for too long.",
+    "options": [
+      "have been arguing",
+      "are arguing",
+      "argued"
+    ],
+    "answer": "have been arguing"
+  },
+  {
+    "id": 381,
+    "category": "Present Perfect Simple",
+    "type": "gap_fill",
+    "question": "I ___ (visit) London three times.",
+    "answer": "have visited"
+  },
+  {
+    "id": 382,
+    "category": "Present Perfect Simple",
+    "type": "gap_fill",
+    "question": "She ___ (just / finish) her homework.",
+    "answer": "has just finished"
+  },
+  {
+    "id": 383,
+    "category": "Present Perfect Simple",
+    "type": "gap_fill",
+    "question": "They ___ (not decide) what to do yet.",
+    "answer": "have not decided"
+  },
+  {
+    "id": 384,
+    "category": "Present Perfect Simple",
+    "type": "gap_fill",
+    "question": "He ___ (never / see) snow in his life.",
+    "answer": "has never seen"
+  },
+  {
+    "id": 385,
+    "category": "Present Perfect Simple",
+    "type": "gap_fill",
+    "question": "We ___ (already / buy) the tickets.",
+    "answer": "have already bought"
+  },
+  {
+    "id": 386,
+    "category": "Present Perfect Simple",
+    "type": "gap_fill",
+    "question": "Have you ever ___ (eat) sushi?",
+    "answer": "eaten"
+  },
+  {
+    "id": 387,
+    "category": "Present Perfect Simple",
+    "type": "gap_fill",
+    "question": "She ___ (live) here since 2010.",
+    "answer": "has lived"
+  },
+  {
+    "id": 388,
+    "category": "Present Perfect Simple",
+    "type": "gap_fill",
+    "question": "I ___ (not hear) from him recently.",
+    "answer": "have not heard"
+  },
+  {
+    "id": 389,
+    "category": "Present Perfect Simple",
+    "type": "gap_fill",
+    "question": "They ___ (break) the record again.",
+    "answer": "have broken"
+  },
+  {
+    "id": 390,
+    "category": "Present Perfect Simple",
+    "type": "gap_fill",
+    "question": "Someone ___ (steal) my phone!",
+    "answer": "has stolen"
+  },
+  {
+    "id": 391,
+    "category": "Present Perfect Simple",
+    "type": "rewrite_correct",
+    "question": "I have seen that film yesterday. (Use the correct tense.)",
+    "answer": "I saw that film yesterday."
+  },
+  {
+    "id": 392,
+    "category": "Present Perfect Simple",
+    "type": "rewrite_correct",
+    "question": "She already has finished her work. (Rewrite correctly.)",
+    "answer": "She has already finished her work."
+  },
+  {
+    "id": 393,
+    "category": "Present Perfect Simple",
+    "type": "rewrite_correct",
+    "question": "They have bought already the tickets. (Rewrite correctly.)",
+    "answer": "They have already bought the tickets."
+  },
+  {
+    "id": 394,
+    "category": "Present Perfect Simple",
+    "type": "rewrite_correct",
+    "question": "He didn’t never seen the sea before. (Rewrite using Present Perfect.)",
+    "answer": "He has never seen the sea before."
+  },
+  {
+    "id": 395,
+    "category": "Present Perfect Simple",
+    "type": "rewrite_correct",
+    "question": "I am living here since five years. (Rewrite using Present Perfect.)",
+    "answer": "I have lived here for five years."
+  },
+  {
+    "id": 396,
+    "category": "Present Perfect Simple",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: She ___ her keys again.",
+    "options": [
+      "lost",
+      "has lost",
+      "has been losing"
+    ],
+    "answer": "has lost"
+  },
+  {
+    "id": 397,
+    "category": "Present Perfect Simple",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "I have just finished my homework.",
+      "I just have finished my homework.",
+      "I have finished just my homework."
+    ],
+    "answer": "I have just finished my homework."
+  },
+  {
+    "id": 398,
+    "category": "Present Perfect Simple",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: They ___ in this town all their lives.",
+    "options": [
+      "have lived",
+      "lived",
+      "have been living"
+    ],
+    "answer": "have lived"
+  },
+  {
+    "id": 399,
+    "category": "Present Perfect Simple",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Have you ever was to Paris?",
+      "Have you ever been to Paris?",
+      "Did you ever been to Paris?"
+    ],
+    "answer": "Have you ever been to Paris?"
+  },
+  {
+    "id": 400,
+    "category": "Present Perfect Simple",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: We ___ each other since primary school.",
+    "options": [
+      "have known",
+      "knew",
+      "have been knowing"
+    ],
+    "answer": "have known"
+  },
+  {
+    "id": 401,
+    "category": "Present Simple",
+    "type": "gap_fill",
+    "question": "She ___ (go) to the gym every Monday.",
+    "answer": "goes"
+  },
+  {
+    "id": 402,
+    "category": "Present Simple",
+    "type": "gap_fill",
+    "question": "I ___ (not like) black coffee.",
+    "answer": "do not like"
+  },
+  {
+    "id": 403,
+    "category": "Present Simple",
+    "type": "gap_fill",
+    "question": "They ___ (live) in a small town near the coast.",
+    "answer": "live"
+  },
+  {
+    "id": 404,
+    "category": "Present Simple",
+    "type": "gap_fill",
+    "question": "My father ___ (work) as a lawyer.",
+    "answer": "works"
+  },
+  {
+    "id": 405,
+    "category": "Present Simple",
+    "type": "gap_fill",
+    "question": "We ___ (usually / have) lunch at noon.",
+    "answer": "usually have"
+  },
+  {
+    "id": 406,
+    "category": "Present Simple",
+    "type": "gap_fill",
+    "question": "He ___ (not speak) French very well.",
+    "answer": "does not speak"
+  },
+  {
+    "id": 407,
+    "category": "Present Simple",
+    "type": "gap_fill",
+    "question": "The train ___ (leave) at 7:45 every morning.",
+    "answer": "leaves"
+  },
+  {
+    "id": 408,
+    "category": "Present Simple",
+    "type": "gap_fill",
+    "question": "Water ___ (boil) at 100 degrees Celsius.",
+    "answer": "boils"
+  },
+  {
+    "id": 409,
+    "category": "Present Simple",
+    "type": "gap_fill",
+    "question": "She often ___ (help) her younger brother with his homework.",
+    "answer": "helps"
+  },
+  {
+    "id": 410,
+    "category": "Present Simple",
+    "type": "gap_fill",
+    "question": "Do you ___ (understand) the instructions?",
+    "answer": "understand"
+  },
+  {
+    "id": 411,
+    "category": "Present Simple",
+    "type": "rewrite_correct",
+    "question": "He don’t like classical music. (Rewrite the sentence correctly.)",
+    "answer": "He doesn’t like classical music."
+  },
+  {
+    "id": 412,
+    "category": "Present Simple",
+    "type": "rewrite_correct",
+    "question": "Every day I am taking the bus to school. (Use Present Simple.)",
+    "answer": "Every day I take the bus to school."
+  },
+  {
+    "id": 413,
+    "category": "Present Simple",
+    "type": "rewrite_correct",
+    "question": "She go to work by car. (Rewrite the sentence correctly.)",
+    "answer": "She goes to work by car."
+  },
+  {
+    "id": 414,
+    "category": "Present Simple",
+    "type": "rewrite_correct",
+    "question": "We usually are having dinner at seven. (Use Present Simple.)",
+    "answer": "We usually have dinner at seven."
+  },
+  {
+    "id": 415,
+    "category": "Present Simple",
+    "type": "rewrite_correct",
+    "question": "Does she likes chocolate? (Rewrite the sentence correctly.)",
+    "answer": "Does she like chocolate?"
+  },
+  {
+    "id": 416,
+    "category": "Present Simple",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: My brother ___ football every weekend.",
+    "options": [
+      "plays",
+      "is playing",
+      "play"
+    ],
+    "answer": "plays"
+  },
+  {
+    "id": 417,
+    "category": "Present Simple",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "They doesn’t live here.",
+      "They don’t live here.",
+      "They not live here."
+    ],
+    "answer": "They don’t live here."
+  },
+  {
+    "id": 418,
+    "category": "Present Simple",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: ___ you speak any other languages?",
+    "options": [
+      "Do",
+      "Does",
+      "Are"
+    ],
+    "answer": "Do"
+  },
+  {
+    "id": 419,
+    "category": "Present Simple",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "The shop close at six o’clock.",
+      "The shop closes at six o’clock.",
+      "The shop is closing at six o’clock every day."
+    ],
+    "answer": "The shop closes at six o’clock."
+  },
+  {
+    "id": 420,
+    "category": "Present Simple",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: She ___ to music while she studies.",
+    "options": [
+      "often listens",
+      "is often listening",
+      "listen often"
+    ],
+    "answer": "often listens"
+  },
+  {
+    "id": 421,
+    "category": "Relative Clauses",
+    "type": "gap_fill",
+    "question": "The man ___ lives next door is a doctor.",
+    "answer": "who"
+  },
+  {
+    "id": 422,
+    "category": "Relative Clauses",
+    "type": "gap_fill",
+    "question": "The book ___ you lent me was fascinating.",
+    "answer": "that"
+  },
+  {
+    "id": 423,
+    "category": "Relative Clauses",
+    "type": "gap_fill",
+    "question": "This is the place ___ we first met.",
+    "answer": "where"
+  },
+  {
+    "id": 424,
+    "category": "Relative Clauses",
+    "type": "gap_fill",
+    "question": "She’s the student ___ project won the prize.",
+    "answer": "whose"
+  },
+  {
+    "id": 425,
+    "category": "Relative Clauses",
+    "type": "gap_fill",
+    "question": "The film ___ we saw last night was very moving.",
+    "answer": "which"
+  },
+  {
+    "id": 426,
+    "category": "Relative Clauses",
+    "type": "gap_fill",
+    "question": "Do you know the reason ___ he left so suddenly?",
+    "answer": "why"
+  },
+  {
+    "id": 427,
+    "category": "Relative Clauses",
+    "type": "gap_fill",
+    "question": "The teacher ___ teaches us English is from Canada.",
+    "answer": "who"
+  },
+  {
+    "id": 428,
+    "category": "Relative Clauses",
+    "type": "gap_fill",
+    "question": "That’s the restaurant ___ I told you about.",
+    "answer": "that"
+  },
+  {
+    "id": 429,
+    "category": "Relative Clauses",
+    "type": "gap_fill",
+    "question": "The museum ___ we visited was closed on Monday.",
+    "answer": "which"
+  },
+  {
+    "id": 430,
+    "category": "Relative Clauses",
+    "type": "gap_fill",
+    "question": "I have a friend ___ father works for the United Nations.",
+    "answer": "whose"
+  },
+  {
+    "id": 431,
+    "category": "Relative Clauses",
+    "type": "rewrite_correct",
+    "question": "The man is my uncle. He is standing over there. (Join the sentences using a relative clause.)",
+    "answer": "The man who is standing over there is my uncle."
+  },
+  {
+    "id": 432,
+    "category": "Relative Clauses",
+    "type": "rewrite_correct",
+    "question": "The book is on the table. You were looking for it. (Join the sentences using a relative clause.)",
+    "answer": "The book you were looking for is on the table."
+  },
+  {
+    "id": 433,
+    "category": "Relative Clauses",
+    "type": "rewrite_correct",
+    "question": "The woman is a famous journalist. I met her yesterday. (Join the sentences using a relative clause.)",
+    "answer": "The woman whom I met yesterday is a famous journalist."
+  },
+  {
+    "id": 434,
+    "category": "Relative Clauses",
+    "type": "rewrite_correct",
+    "question": "We stayed in a hotel. It was very expensive. (Join the sentences using a relative clause.)",
+    "answer": "We stayed in a hotel which was very expensive."
+  },
+  {
+    "id": 435,
+    "category": "Relative Clauses",
+    "type": "rewrite_correct",
+    "question": "He is the kind of person. Everybody likes him. (Join the sentences using a relative clause.)",
+    "answer": "He is the kind of person who everybody likes."
+  },
+  {
+    "id": 436,
+    "category": "Relative Clauses",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: The woman ___ you spoke to is my teacher.",
+    "options": [
+      "who",
+      "which",
+      "where"
+    ],
+    "answer": "who"
+  },
+  {
+    "id": 437,
+    "category": "Relative Clauses",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "This is the house where I was born in.",
+      "This is the house where I was born.",
+      "This is the house that I was born."
+    ],
+    "answer": "This is the house where I was born."
+  },
+  {
+    "id": 438,
+    "category": "Relative Clauses",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: The company ___ products are sold worldwide is based in Spain.",
+    "options": [
+      "whose",
+      "which",
+      "who"
+    ],
+    "answer": "whose"
+  },
+  {
+    "id": 439,
+    "category": "Relative Clauses",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "The film, that we saw last night, was boring.",
+      "The film, which we saw last night, was boring.",
+      "The film which we saw last night, was boring."
+    ],
+    "answer": "The film, which we saw last night, was boring."
+  },
+  {
+    "id": 440,
+    "category": "Relative Clauses",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: That’s the reason ___ I called you.",
+    "options": [
+      "which",
+      "why",
+      "what"
+    ],
+    "answer": "why"
+  },
+  {
+    "id": 441,
+    "category": "Reported Speech",
+    "type": "gap_fill",
+    "question": "“I am tired,” she said. → She said that she ___ tired.",
+    "answer": "was"
+  },
+  {
+    "id": 442,
+    "category": "Reported Speech",
+    "type": "gap_fill",
+    "question": "“We will call you tomorrow,” they promised. → They promised that they ___ call me the next day.",
+    "answer": "would"
+  },
+  {
+    "id": 443,
+    "category": "Reported Speech",
+    "type": "gap_fill",
+    "question": "“I have never been to Spain,” he said. → He said that he ___ never ___ to Spain.",
+    "answer": "had, been"
+  },
+  {
+    "id": 444,
+    "category": "Reported Speech",
+    "type": "gap_fill",
+    "question": "“I’m studying for my exam,” she told me. → She told me that she ___ studying for her exam.",
+    "answer": "was"
+  },
+  {
+    "id": 445,
+    "category": "Reported Speech",
+    "type": "gap_fill",
+    "question": "“I can’t come to the party,” he said. → He said that he ___ come to the party.",
+    "answer": "couldn’t"
+  },
+  {
+    "id": 446,
+    "category": "Reported Speech",
+    "type": "gap_fill",
+    "question": "“We are leaving now,” they said. → They said that they ___ leaving then.",
+    "answer": "were"
+  },
+  {
+    "id": 447,
+    "category": "Reported Speech",
+    "type": "gap_fill",
+    "question": "“I didn’t understand the question,” she admitted. → She admitted that she ___ understand the question.",
+    "answer": "hadn’t"
+  },
+  {
+    "id": 448,
+    "category": "Reported Speech",
+    "type": "gap_fill",
+    "question": "“I may be late,” he said. → He said that he ___ be late.",
+    "answer": "might"
+  },
+  {
+    "id": 449,
+    "category": "Reported Speech",
+    "type": "gap_fill",
+    "question": "“You must finish this today,” the boss told us. → The boss told us that we ___ finish that that day.",
+    "answer": "had to"
+  },
+  {
+    "id": 450,
+    "category": "Reported Speech",
+    "type": "gap_fill",
+    "question": "“I am going to visit my parents,” she said. → She said that she ___ going to visit her parents.",
+    "answer": "was"
+  },
+  {
+    "id": 451,
+    "category": "Reported Speech",
+    "type": "rewrite_correct",
+    "question": "“I don’t like coffee,” she said. (Rewrite in reported speech.)",
+    "answer": "She said that she didn’t like coffee."
+  },
+  {
+    "id": 452,
+    "category": "Reported Speech",
+    "type": "rewrite_correct",
+    "question": "“We are working on a new project,” they said. (Rewrite in reported speech.)",
+    "answer": "They said that they were working on a new project."
+  },
+  {
+    "id": 453,
+    "category": "Reported Speech",
+    "type": "rewrite_correct",
+    "question": "“I have finished my homework,” he told me. (Rewrite in reported speech.)",
+    "answer": "He told me that he had finished his homework."
+  },
+  {
+    "id": 454,
+    "category": "Reported Speech",
+    "type": "rewrite_correct",
+    "question": "“I will help you with the report,” she promised. (Rewrite in reported speech.)",
+    "answer": "She promised that she would help me with the report."
+  },
+  {
+    "id": 455,
+    "category": "Reported Speech",
+    "type": "rewrite_correct",
+    "question": "“Do you understand the question?” the teacher asked us. (Rewrite in reported speech.)",
+    "answer": "The teacher asked us if we understood the question."
+  },
+  {
+    "id": 456,
+    "category": "Reported Speech",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: “I’m busy now,” he said. → He said that he ___ busy.",
+    "options": [
+      "was",
+      "is",
+      "has been"
+    ],
+    "answer": "was"
+  },
+  {
+    "id": 457,
+    "category": "Reported Speech",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "She told that she was tired.",
+      "She told me that she was tired.",
+      "She said me that she was tired."
+    ],
+    "answer": "She told me that she was tired."
+  },
+  {
+    "id": 458,
+    "category": "Reported Speech",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: “We can’t help you,” they said. → They said that they ___ help me.",
+    "options": [
+      "can’t",
+      "couldn’t",
+      "cannot"
+    ],
+    "answer": "couldn’t"
+  },
+  {
+    "id": 459,
+    "category": "Reported Speech",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "He said he will call me.",
+      "He said he would call me.",
+      "He said he calls me."
+    ],
+    "answer": "He said he would call me."
+  },
+  {
+    "id": 460,
+    "category": "Reported Speech",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: “Did you enjoy the film?” she asked. → She asked ___ the film.",
+    "options": [
+      "if I enjoyed",
+      "that I enjoyed",
+      "if did I enjoy"
+    ],
+    "answer": "if I enjoyed"
+  },
+  {
+    "id": 461,
+    "category": "Used To / Would (past habits)",
+    "type": "gap_fill",
+    "question": "When I was a child, I ___ (play) outside until it got dark.",
+    "answer": "used to play"
+  },
+  {
+    "id": 462,
+    "category": "Used To / Would (past habits)",
+    "type": "gap_fill",
+    "question": "We ___ (go) to the same seaside town every summer.",
+    "answer": "used to go"
+  },
+  {
+    "id": 463,
+    "category": "Used To / Would (past habits)",
+    "type": "gap_fill",
+    "question": "My grandfather ___ (tell) us stories by the fire.",
+    "answer": "would tell"
+  },
+  {
+    "id": 464,
+    "category": "Used To / Would (past habits)",
+    "type": "gap_fill",
+    "question": "She ___ (not like) vegetables, but now she eats them every day.",
+    "answer": "didn’t use to like"
+  },
+  {
+    "id": 465,
+    "category": "Used To / Would (past habits)",
+    "type": "gap_fill",
+    "question": "We ___ (live) in the countryside before we moved to the city.",
+    "answer": "used to live"
+  },
+  {
+    "id": 466,
+    "category": "Used To / Would (past habits)",
+    "type": "gap_fill",
+    "question": "On winter evenings, we ___ (sit) by the fireplace and talk for hours.",
+    "answer": "would sit"
+  },
+  {
+    "id": 467,
+    "category": "Used To / Would (past habits)",
+    "type": "gap_fill",
+    "question": "He ___ (smoke), but he gave up years ago.",
+    "answer": "used to smoke"
+  },
+  {
+    "id": 468,
+    "category": "Used To / Would (past habits)",
+    "type": "gap_fill",
+    "question": "Did you ___ (go) camping when you were a teenager?",
+    "answer": "use to go"
+  },
+  {
+    "id": 469,
+    "category": "Used To / Would (past habits)",
+    "type": "gap_fill",
+    "question": "There ___ (be) a cinema here, but it closed down.",
+    "answer": "used to be"
+  },
+  {
+    "id": 470,
+    "category": "Used To / Would (past habits)",
+    "type": "gap_fill",
+    "question": "She ___ (always / bring) us sweets when she visited.",
+    "answer": "would always bring"
+  },
+  {
+    "id": 471,
+    "category": "Used To / Would (past habits)",
+    "type": "rewrite_correct",
+    "question": "I was playing the piano every day when I was a child. (Use ‘used to’.)",
+    "answer": "I used to play the piano every day when I was a child."
+  },
+  {
+    "id": 472,
+    "category": "Used To / Would (past habits)",
+    "type": "rewrite_correct",
+    "question": "We went to my grandparents’ farm every summer. (Use ‘would’.)",
+    "answer": "We would go to my grandparents’ farm every summer."
+  },
+  {
+    "id": 473,
+    "category": "Used To / Would (past habits)",
+    "type": "rewrite_correct",
+    "question": "He was living in London before he moved to Paris. (Use ‘used to’.)",
+    "answer": "He used to live in London before he moved to Paris."
+  },
+  {
+    "id": 474,
+    "category": "Used To / Would (past habits)",
+    "type": "rewrite_correct",
+    "question": "I didn’t went to bed late when I was at school. (Use ‘used to’ correctly.)",
+    "answer": "I didn’t use to go to bed late when I was at school."
+  },
+  {
+    "id": 475,
+    "category": "Used To / Would (past habits)",
+    "type": "rewrite_correct",
+    "question": "She always told us the same story before bed. (Use ‘would’.)",
+    "answer": "She would always tell us the same story before bed."
+  },
+  {
+    "id": 476,
+    "category": "Used To / Would (past habits)",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: We ___ in this neighbourhood, but we moved last year.",
+    "options": [
+      "used to live",
+      "would living",
+      "were used to live"
+    ],
+    "answer": "used to live"
+  },
+  {
+    "id": 477,
+    "category": "Used To / Would (past habits)",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Did you used to play an instrument?",
+      "Did you use to play an instrument?",
+      "Used you to play an instrument?"
+    ],
+    "answer": "Did you use to play an instrument?"
+  },
+  {
+    "id": 478,
+    "category": "Used To / Would (past habits)",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: My grandmother ___ bake delicious cakes for us.",
+    "options": [
+      "used to",
+      "would",
+      "was used to"
+    ],
+    "answer": "would"
+  },
+  {
+    "id": 479,
+    "category": "Used To / Would (past habits)",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "I didn’t use to like coffee.",
+      "I didn’t used to like coffee.",
+      "I not used to like coffee."
+    ],
+    "answer": "I didn’t use to like coffee."
+  },
+  {
+    "id": 480,
+    "category": "Used To / Would (past habits)",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: There ___ a park here, but now there is a shopping centre.",
+    "options": [
+      "used to be",
+      "was used to be",
+      "would be"
+    ],
+    "answer": "used to be"
+  },
+  {
+    "id": 481,
+    "category": "Word Formation",
+    "type": "gap_fill",
+    "question": "Her performance was truly ___ (impress).",
+    "answer": "impressive"
+  },
+  {
+    "id": 482,
+    "category": "Word Formation",
+    "type": "gap_fill",
+    "question": "We need to improve our ___ (communicate) skills.",
+    "answer": "communication"
+  },
+  {
+    "id": 483,
+    "category": "Word Formation",
+    "type": "gap_fill",
+    "question": "He is a very ___ (create) designer.",
+    "answer": "creative"
+  },
+  {
+    "id": 484,
+    "category": "Word Formation",
+    "type": "gap_fill",
+    "question": "The company is known for its ___ (innovate).",
+    "answer": "innovation"
+  },
+  {
+    "id": 485,
+    "category": "Word Formation",
+    "type": "gap_fill",
+    "question": "They showed great ___ (determine) during the project.",
+    "answer": "determination"
+  },
+  {
+    "id": 486,
+    "category": "Word Formation",
+    "type": "gap_fill",
+    "question": "She answered all the questions ___ (confident).",
+    "answer": "confidently"
+  },
+  {
+    "id": 487,
+    "category": "Word Formation",
+    "type": "gap_fill",
+    "question": "The new policy led to a significant ___ (reduce) in costs.",
+    "answer": "reduction"
+  },
+  {
+    "id": 488,
+    "category": "Word Formation",
+    "type": "gap_fill",
+    "question": "We were surprised by the ___ (accurate) of his predictions.",
+    "answer": "accuracy"
+  },
+  {
+    "id": 489,
+    "category": "Word Formation",
+    "type": "gap_fill",
+    "question": "Her ___ (leader) qualities are widely recognised.",
+    "answer": "leadership"
+  },
+  {
+    "id": 490,
+    "category": "Word Formation",
+    "type": "gap_fill",
+    "question": "Regular exercise can improve your overall ___ (fit).",
+    "answer": "fitness"
+  },
+  {
+    "id": 491,
+    "category": "Word Formation",
+    "type": "rewrite_correct",
+    "question": "He is a very success man. (Use the correct form of the word.)",
+    "answer": "He is a very successful man."
+  },
+  {
+    "id": 492,
+    "category": "Word Formation",
+    "type": "rewrite_correct",
+    "question": "We need more financiable support. (Use the correct form of the word.)",
+    "answer": "We need more financial support."
+  },
+  {
+    "id": 493,
+    "category": "Word Formation",
+    "type": "rewrite_correct",
+    "question": "She reacted very anger to the news. (Use the correct form of the word.)",
+    "answer": "She reacted very angrily to the news."
+  },
+  {
+    "id": 494,
+    "category": "Word Formation",
+    "type": "rewrite_correct",
+    "question": "This solution is not effect. (Use the correct form of the word.)",
+    "answer": "This solution is not effective."
+  },
+  {
+    "id": 495,
+    "category": "Word Formation",
+    "type": "rewrite_correct",
+    "question": "They showed a lot of responsability. (Use the correct form of the word.)",
+    "answer": "They showed a lot of responsibility."
+  },
+  {
+    "id": 496,
+    "category": "Word Formation",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: The course was very ___; I learned a lot.",
+    "options": [
+      "inform",
+      "informative",
+      "information"
+    ],
+    "answer": "informative"
+  },
+  {
+    "id": 497,
+    "category": "Word Formation",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "We need to increase our productive.",
+      "We need to increase our productivity.",
+      "We need to increase our producting."
+    ],
+    "answer": "We need to increase our productivity."
+  },
+  {
+    "id": 498,
+    "category": "Word Formation",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: Her ___ attitude helped the team succeed.",
+    "options": [
+      "positivity",
+      "positive",
+      "positively"
+    ],
+    "answer": "positive"
+  },
+  {
+    "id": 499,
+    "category": "Word Formation",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "The machine works automatic.",
+      "The machine works automatically.",
+      "The machine is automaticly working."
+    ],
+    "answer": "The machine works automatically."
+  },
+  {
+    "id": 500,
+    "category": "Word Formation",
+    "type": "choose_correct_answer",
+    "question": "Choose the correct option: There has been a dramatic ___ in sales.",
+    "options": [
+      "improve",
+      "improvement",
+      "improving"
+    ],
+    "answer": "improvement"
+  }
+]

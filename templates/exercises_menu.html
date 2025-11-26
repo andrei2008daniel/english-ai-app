@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Exercises</h1>
+<p>Choose a grammar category to practice:</p>
+
+<div class="card-grid">
+    {% for cat in categories %}
+        <a href="{{ url_for('exercises_page', category=cat) }}" class="card">
+            <h2>{{ cat }}</h2>
+            <p>Practice exercises for {{ cat }}.</p>
+        </a>
+    {% endfor %}
+</div>
+{% endblock %}

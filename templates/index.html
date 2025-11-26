@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Welcome to Erasmus App 2</h1>
+<p>This app helps you practice advanced English grammar for Erasmus exams.</p>
+
+<div class="card-grid">
+    <a class="card" href="{{ url_for('lessons_menu') }}">
+        <h2>Lessons</h2>
+        <p>Read detailed Romanian explanations for 25 key grammar topics.</p>
+    </a>
+    <a class="card" href="{{ url_for('exercises_menu') }}">
+        <h2>Exercises</h2>
+        <p>Practice each lesson with targeted exercises.</p>
+    </a>
+    <a class="card" href="{{ url_for('test_page') }}">
+        <h2>Final Test (100 questions)</h2>
+        <p>Mixed grammar test, from easier to advanced.</p>
+    </a>
+    <a class="card" href="{{ url_for('translate_page') }}">
+        <h2>Translator</h2>
+        <p>Translate sentences between Romanian and English.</p>
+    </a>
+</div>
+{% endblock %}

@@ -1,0 +1,452 @@
+[
+  {
+    "id": "present_simple",
+    "title": "Present Simple",
+    "group": "Timpuri verbale",
+    "level": "C1",
+    "theory": [
+      "Present Simple descrie obiceiuri, rutine, adevăruri generale, stări permanente și situații considerate stabile.",
+      "Forma afirmativă: subiect + verb (I/you/we/they work) și subiect + verb + -s/-es pentru he/she/it (she works, he goes).",
+      "Forma negativă: subiect + do/does not + verb la forma de bază (They do not agree, He does not understand).",
+      "Forma interogativă: Do/Does + subiect + verb? (Do you agree?, Does she study here?).",
+      "Este frecvent folosit cu adverbe de frecvență (always, usually, often, rarely, never) și marcatori de timp precum every day, on Mondays, at weekends."
+    ],
+    "examples": [
+      "She works as an English teacher at a private high school.",
+      "The conference starts at nine o'clock sharp every morning.",
+      "I usually read academic articles in the evening."
+    ]
+  },
+  {
+    "id": "present_continuous",
+    "title": "Present Continuous",
+    "group": "Timpuri verbale",
+    "level": "C1",
+    "theory": [
+      "Present Continuous descrie acțiuni aflate în desfășurare în momentul vorbirii, situații temporare și tendințe în schimbare.",
+      "Forma afirmativă: subiect + am/is/are + verb + -ing (I am reading, she is working, they are travelling).",
+      "Forma negativă: subiect + am/is/are not + verb + -ing (He isn't listening, We are not studying tonight).",
+      "Forma interogativă: Am/Is/Are + subiect + verb + -ing? (Are you watching this?, Is she coming?).",
+      "Nu se folosește, în mod normal, cu verbe stative (know, like, believe), iar marcatori tipici sunt now, at the moment, currently, these days."
+    ],
+    "examples": [
+      "I am currently working on my Erasmus application.",
+      "More and more students are choosing to study abroad these days.",
+      "Are you paying attention to what the teacher is explaining?"
+    ]
+  },
+  {
+    "id": "present_perfect",
+    "title": "Present Perfect Simple",
+    "group": "Timpuri verbale",
+    "level": "C1",
+    "theory": [
+      "Present Perfect Simple leagă trecutul de prezent și exprimă experiențe, acțiuni finalizate cu efect în prezent sau situații începute în trecut și încă valabile.",
+      "Forma afirmativă: subiect + have/has + participiu trecut (I have seen, she has finished).",
+      "Forma negativă: subiect + have/has not + participiu trecut (They haven't decided yet).",
+      "Forma interogativă: Have/Has + subiect + participiu trecut? (Have you ever travelled abroad?).",
+      "Se combină cu adverbe precum ever, never, already, yet, just, recently, for, since; nu se folosește cu marcatori de timp încheiați precum yesterday, last week."
+    ],
+    "examples": [
+      "I have already submitted my Erasmus application.",
+      "She has never been to an English-speaking country.",
+      "Have you read the article I sent you?"
+    ]
+  },
+  {
+    "id": "present_perfect_continuous",
+    "title": "Present Perfect Continuous",
+    "group": "Timpuri verbale",
+    "level": "C1",
+    "theory": [
+      "Present Perfect Continuous subliniază durata unei acțiuni care a început în trecut și continuă până în prezent sau s-a încheiat recent cu efect vizibil acum.",
+      "Forma afirmativă: subiect + have/has been + verb + -ing (I have been studying, she has been working).",
+      "Forma negativă: subiect + have/has not been + verb + -ing.",
+      "Forma interogativă: Have/Has + subiect + been + verb + -ing?",
+      "Se folosește frecvent cu for și since pentru a exprima intervalul de timp, accentuând procesul, nu doar rezultatul."
+    ],
+    "examples": [
+      "I have been preparing for this English exam all week.",
+      "She is exhausted because she has been working overtime recently.",
+      "How long have you been learning English?"
+    ]
+  },
+  {
+    "id": "past_simple",
+    "title": "Past Simple",
+    "group": "Timpuri verbale",
+    "level": "C1",
+    "theory": [
+      "Past Simple descrie acțiuni finalizate în trecut, evenimente punctuale și narațiuni în ordine cronologică.",
+      "Forma afirmativă: subiect + verb la trecut (regular: -ed, irregular: formă proprie – went, saw, took).",
+      "Forma negativă: subiect + did not + verb la forma de bază (He did not understand the question).",
+      "Forma interogativă: Did + subiect + verb la forma de bază? (Did you see the film?).",
+      "Se folosește cu marcatori de timp clari precum yesterday, last week, two years ago, in 2015, when I was a child."
+    ],
+    "examples": [
+      "I visited my grandparents last weekend.",
+      "She passed all her exams with excellent grades.",
+      "Did you watch the documentary about climate change?"
+    ]
+  },
+  {
+    "id": "past_continuous",
+    "title": "Past Continuous",
+    "group": "Timpuri verbale",
+    "level": "C1",
+    "theory": [
+      "Past Continuous descrie acțiuni aflate în desfășurare la un moment precis în trecut sau fundalul unei narațiuni.",
+      "Forma afirmativă: subiect + was/were + verb + -ing (I was reading, they were talking).",
+      "Forma negativă: subiect + was/were not + verb + -ing.",
+      "Forma interogativă: Was/Were + subiect + verb + -ing?",
+      "Se combină adesea cu Past Simple pentru a arăta o acțiune întreruptă de alta (I was walking home when it started to rain)."
+    ],
+    "examples": [
+      "I was studying when you called me yesterday.",
+      "They were discussing the project while the teacher was listening.",
+      "It was raining heavily when we left the building."
+    ]
+  },
+  {
+    "id": "past_perfect",
+    "title": "Past Perfect Simple",
+    "group": "Timpuri verbale",
+    "level": "C1",
+    "theory": [
+      "Past Perfect Simple exprimă o acțiune care s-a întâmplat înaintea altei acțiuni trecute sau înaintea unui moment clar definit în trecut.",
+      "Forma afirmativă: subiect + had + participiu trecut (She had left, they had finished).",
+      "Forma negativă: subiect + had not + participiu trecut.",
+      "Forma interogativă: Had + subiect + participiu trecut?",
+      "Se folosește frecvent cu marcatori precum by the time, before, after, already, just, pentru a clarifica ordinea evenimentelor."
+    ],
+    "examples": [
+      "By the time we arrived, the teacher had already started the lesson.",
+      "She was nervous because she had never flown before.",
+      "They had finished the report before the deadline."
+    ]
+  },
+  {
+    "id": "past_perfect_continuous",
+    "title": "Past Perfect Continuous",
+    "group": "Timpuri verbale",
+    "level": "C1",
+    "theory": [
+      "Past Perfect Continuous evidențiază durata unei acțiuni care a început înainte de un moment din trecut și, de obicei, continua până aproape de acel moment.",
+      "Forma afirmativă: subiect + had been + verb + -ing (They had been working, she had been studying).",
+      "Forma negativă: subiect + had not been + verb + -ing.",
+      "Forma interogativă: Had + subiect + been + verb + -ing?",
+      "Se utilizează adesea pentru a explica cauza unei stări sau situații din trecut (He was tired because he had been working all night)."
+    ],
+    "examples": [
+      "She was exhausted because she had been preparing for the exam all week.",
+      "They had been waiting for over an hour when the bus finally arrived.",
+      "Had you been working there long before you decided to resign?"
+    ]
+  },
+  {
+    "id": "future_simple",
+    "title": "Future Simple (will)",
+    "group": "Timpuri verbale",
+    "level": "C1",
+    "theory": [
+      "Future Simple exprimă predicții bazate pe opinie, decizii spontane, promisiuni, oferte și amenințări.",
+      "Forma afirmativă: subiect + will + verb la forma de bază (I will help, she will come).",
+      "Forma negativă: subiect + will not (won't) + verb la forma de bază.",
+      "Forma interogativă: Will + subiect + verb la forma de bază?",
+      "Este frecvent folosit cu expresii precum I think, I believe, probably, maybe, I'm sure, I hope."
+    ],
+    "examples": [
+      "I think it will rain later this afternoon.",
+      "Don't worry, I'll help you with your presentation.",
+      "Will you attend the conference next week?"
+    ]
+  },
+  {
+    "id": "future_continuous",
+    "title": "Future Continuous",
+    "group": "Timpuri verbale",
+    "level": "C1",
+    "theory": [
+      "Future Continuous descrie acțiuni care vor fi în desfășurare la un moment specific în viitor sau activități planificate considerate relativ sigure.",
+      "Forma afirmativă: subiect + will be + verb + -ing (I will be working, they will be travelling).",
+      "Forma negativă: subiect + will not be + verb + -ing.",
+      "Forma interogativă: Will + subiect + be + verb + -ing?",
+      "Poate fi folosit pentru a întreba politicos despre planurile cuiva (Will you be joining us for dinner?)."
+    ],
+    "examples": [
+      "This time tomorrow, I'll be flying to Brussels.",
+      "Don't call me at nine; I'll be having an interview then.",
+      "Will you be staying at the same hotel as last time?"
+    ]
+  },
+  {
+    "id": "future_perfect",
+    "title": "Future Perfect Simple",
+    "group": "Timpuri verbale",
+    "level": "C1",
+    "theory": [
+      "Future Perfect Simple exprimă acțiuni care vor fi fost finalizate înainte de un anumit moment în viitor.",
+      "Forma afirmativă: subiect + will have + participiu trecut (I will have finished, they will have completed).",
+      "Forma negativă: subiect + will not have + participiu trecut.",
+      "Forma interogativă: Will + subiect + have + participiu trecut?",
+      "Este folosit frecvent cu by + moment de timp (by 2030, by next week, by the time you arrive)."
+    ],
+    "examples": [
+      "By next year, I will have graduated from high school.",
+      "She will have finished the report by the time the meeting starts.",
+      "Will they have completed the project before the deadline?"
+    ]
+  },
+  {
+    "id": "future_perfect_continuous",
+    "title": "Future Perfect Continuous",
+    "group": "Timpuri verbale",
+    "level": "C1",
+    "theory": [
+      "Future Perfect Continuous pune accent pe durata unei acțiuni care va fi în desfășurare până la un anumit moment din viitor.",
+      "Forma afirmativă: subiect + will have been + verb + -ing (I will have been working).",
+      "Forma negativă: subiect + will not have been + verb + -ing.",
+      "Forma interogativă: Will + subiect + have been + verb + -ing?",
+      "Este folosit în special pentru a sublinia cât timp va dura o activitate până la un moment viitor."
+    ],
+    "examples": [
+      "By June, I will have been studying English for ten years.",
+      "Next month, they will have been working on this project for two years.",
+      "Will you have been living here long when you start university?"
+    ]
+  },
+  {
+    "id": "going_to_future",
+    "title": "Going To Future",
+    "group": "Timpuri verbale",
+    "level": "C1",
+    "theory": [
+      "Construcția 'be going to' exprimă planuri și intenții stabilite înainte de momentul vorbirii, precum și predicții bazate pe dovezi clare.",
+      "Forma afirmativă: subiect + am/is/are going to + verb la forma de bază (I'm going to study, They are going to move).",
+      "Forma negativă: subiect + am/is/are not going to + verb la forma de bază.",
+      "Forma interogativă: Am/Is/Are + subiect + going to + verb la forma de bază?",
+      "Diferența față de will: going to sugerează o decizie anterioară sau un indiciu clar, nu o decizie spontană."
+    ],
+    "examples": [
+      "I'm going to apply for an Erasmus scholarship next year.",
+      "Look at those clouds; it's going to rain soon.",
+      "Are you going to talk to your teacher about this problem?"
+    ]
+  },
+  {
+    "id": "used_to",
+    "title": "Used To / Would (past habits)",
+    "group": "Timpuri verbale",
+    "level": "C1",
+    "theory": [
+      "'Used to' exprimă obiceiuri sau situații trecute care nu mai sunt valabile în prezent.",
+      "Structură: subiect + used to + verb la forma de bază (I used to play the piano).",
+      "'Would' poate exprima obiceiuri trecute, dar nu stări; este adesea folosit în narațiuni.",
+      "Forma negativă: did not use to / never used to; interogativ: Did + subiect + use to + verb?",
+      "Nu se confundă cu be used to + ing, care înseamnă 'a fi obișnuit cu'."
+    ],
+    "examples": [
+      "I used to walk to school when I was a child.",
+      "We would spend every summer at our grandparents' house.",
+      "She didn't use to like coffee, but now she does."
+    ]
+  },
+  {
+    "id": "passive_voice",
+    "title": "Passive Voice",
+    "group": "Gramatică",
+    "level": "C1",
+    "theory": [
+      "Voz pasivă mută accentul de pe făptuitor pe acțiune sau pe rezultat; subiectul primește acțiunea în loc să o facă.",
+      "Structură generală: subiect + verb 'to be' în timpul corespunzător + participiu trecut (The report was written).",
+      "Agentul poate fi exprimat cu by + complement (The report was written by the student) sau omis dacă este necunoscut/nesemnificativ.",
+      "Este frecvent folosită în texte academice, științifice și administrative pentru a obiectiva formulările.",
+      "Nu toate verbele pot forma pasiv; verbele tranzitive cu obiect direct sunt cele mai potrivite."
+    ],
+    "examples": [
+      "The results of the study were published in a prestigious journal.",
+      "English is spoken in many countries around the world.",
+      "The project will be completed by the end of the month."
+    ]
+  },
+  {
+    "id": "conditionals",
+    "title": "Conditionals",
+    "group": "Gramatică",
+    "level": "C1",
+    "theory": [
+      "Propozițiile condiționale exprimă relații de tip cauză–efect reale, posibile sau ipotetice între condiție și rezultat.",
+      "Zero conditional: if + Present Simple, Present Simple (If you heat water, it boils) – adevăruri generale.",
+      "First conditional: if + Present Simple, will + verb (If it rains, we will stay at home) – situații reale posibile.",
+      "Second conditional: if + Past Simple, would + verb (If I had more time, I would travel more) – situații ipotetice în prezent/viitor.",
+      "Third conditional: if + Past Perfect, would have + participiu trecut (If I had known, I would have told you) – situații ireale în trecut."
+    ],
+    "examples": [
+      "If you study regularly, you will improve your English significantly.",
+      "If I were you, I would apply for that scholarship.",
+      "If they had arrived earlier, they would have caught the train."
+    ]
+  },
+  {
+    "id": "reported_speech",
+    "title": "Reported Speech",
+    "group": "Gramatică",
+    "level": "C1",
+    "theory": [
+      "Reported Speech redă ceea ce a spus cineva fără a cita exact cuvintele, adesea cu o deplasare a timpului verbal.",
+      "Verbele introductive frecvente: say, tell, explain, ask, admit, promise, suggest.",
+      "În general, timpurile se deplasează cu un pas în trecut când verbul introductiv este la trecut (Present Simple → Past Simple, will → would etc.).",
+      "Pronumele și marcatorii de timp/spațiu se adaptează contextului (now → then, here → there, today → that day).",
+      "Întrebările și imperativul se transformă în structuri enunțiative (He asked me if..., She told me to...)."
+    ],
+    "examples": [
+      "\"I'm tired,\" she said. → She said that she was tired.",
+      "\"I will call you tomorrow,\" he promised. → He promised that he would call me the next day.",
+      "\"Do you like English?\" she asked. → She asked if I liked English."
+    ]
+  },
+  {
+    "id": "modal_verbs",
+    "title": "Modal Verbs",
+    "group": "Gramatică",
+    "level": "C1",
+    "theory": [
+      "Verbele modale exprimă posibilitate, probabilitate, obligație, permisiune, capacitate și recomandare.",
+      "Modale principale: can, could, may, might, must, have to, should, ought to, would.",
+      "Structură: subiect + modal + verb la forma de bază (She can swim, They must leave).",
+      "Modalele de deducție: must (probabilitate mare), may/might/could (posibilitate), can't (imposibilitate).",
+      "Pentru trecut se folosește structura modal + have + participiu trecut (He must have forgotten, They might have left)."
+    ],
+    "examples": [
+      "You should revise your notes before the test.",
+      "She can't be at home; the lights are off.",
+      "They might have missed the train because of the traffic."
+    ]
+  },
+  {
+    "id": "relative_clauses",
+    "title": "Relative Clauses",
+    "group": "Gramatică",
+    "level": "C1",
+    "theory": [
+      "Relative clauses oferă informații suplimentare despre un substantiv, folosind pronume relative precum who, which, that, whose, where, when.",
+      "Defining relative clauses identifică precis substantivul și nu se despart prin virgule; non-defining relative clauses adaugă informație suplimentară și se delimitează prin virgule.",
+      "Who se referă la persoane, which la lucruri, that poate înlocui who/which în propoziții definitorii, iar whose exprimă posesia.",
+      "Pronumele relativ poate fi uneori omis în propoziții definitorii când reprezintă obiectul (The book (that) I bought is interesting).",
+      "În registru formal, prepoziția poate preceda pronumele (the person to whom I spoke), dar în vorbire apare mai des la final."
+    ],
+    "examples": [
+      "The student who sits next to me is from Spain.",
+      "My laptop, which I bought last year, is already outdated.",
+      "She's the teacher whose lessons are always very clear."
+    ]
+  },
+  {
+    "id": "gerunds_infinitives",
+    "title": "Gerunds & Infinitives",
+    "group": "Gramatică",
+    "level": "C1",
+    "theory": [
+      "Gerunziul (verb + -ing) poate funcționa ca substantiv, iar infinitivul (to + verb) apare adesea după anumite verbe și adjective.",
+      "Unele verbe sunt urmate doar de gerunziu (enjoy, avoid, consider, suggest), altele doar de infinitiv (decide, hope, refuse, plan).",
+      "Există verbe care își schimbă sensul în funcție de construcție (remember, stop, try, regret).",
+      "După prepoziții se folosește aproape întotdeauna forma -ing (interested in learning, good at speaking).",
+      "Infinitivul exprimă frecvent scopul (I went to the library to study)."
+    ],
+    "examples": [
+      "I enjoy reading in English in my free time.",
+      "She decided to apply for a master's programme abroad.",
+      "He stopped smoking last year, but he stopped to smoke means something different."
+    ]
+  },
+  {
+    "id": "comparatives_superlatives",
+    "title": "Comparatives & Superlatives",
+    "group": "Gramatică",
+    "level": "C1",
+    "theory": [
+      "Adjectivele de comparație exprimă diferențe de grad între două sau mai multe elemente.",
+      "Adjective scurte: comparative -er + than (smaller than), superlative the -est (the smallest).",
+      "Adjective lungi: comparative cu more + adj. + than, superlative cu the most + adj.",
+      "Forme neregulate: good – better – the best; bad – worse – the worst; far – farther/further – the farthest/furthest.",
+      "Comparația poate fi nuanțată cu much, far, slightly, a bit (much better, slightly cheaper)."
+    ],
+    "examples": [
+      "This exercise is more difficult than the previous one.",
+      "She is the most hardworking student in the group.",
+      "My English is getting better and better."
+    ]
+  },
+  {
+    "id": "articles",
+    "title": "Articles",
+    "group": "Gramatică",
+    "level": "C1",
+    "theory": [
+      "Articolele a/an, the și zero article indică statutul informațional al substantivului (nou, cunoscut, general).",
+      "A/An se folosesc cu substantive la singular, numărabile, când menționăm ceva pentru prima dată sau nu este specific (a book, an idea).",
+      "The se folosește când presupunem că interlocutorul știe deja la ce ne referim sau când substantivul este unic (the sun, the director).",
+      "Zero article apare cu substantive la plural sau ne-numărabile în sens general (Books are expensive, Information is important).",
+      "An se folosește înaintea sunetelor vocalice (an hour, an honest person), nu doar înaintea literelor vocalice."
+    ],
+    "examples": [
+      "I bought a book and a notebook. The book is about linguistics.",
+      "Children usually enjoy playing outside.",
+      "The internet has changed the way we communicate."
+    ]
+  },
+  {
+    "id": "prepositions",
+    "title": "Prepositions",
+    "group": "Gramatică",
+    "level": "C1",
+    "theory": [
+      "Prepozițiile leagă substantivele, pronumele și expresiile de restul propoziției, exprimând relații de loc, timp, cauză sau manieră.",
+      "Prepoziții de timp: at (ora exactă), on (zile și date), in (luni, ani, perioade) – at 5 o'clock, on Monday, in July.",
+      "Prepoziții de loc: at (punct), in (interior sau suprafață tridimensională), on (suprafață) – at the station, in the room, on the wall.",
+      "Multe expresii verbale sunt fixe: depend on, belong to, listen to, look for, wait for, apologise for.",
+      "Prepozițiile nu se traduc întotdeauna literal; combinațiile sunt adesea idiomatice și trebuie învățate în contexte reale."
+    ],
+    "examples": [
+      "I was born in 2007, on the 5th of May, at 3 a.m.",
+      "She is very good at learning new languages.",
+      "We arrived at the airport in time for our flight."
+    ]
+  },
+  {
+    "id": "adjective_adverb",
+    "title": "Adjectives vs Adverbs",
+    "group": "Gramatică",
+    "level": "C1",
+    "theory": [
+      "Adjectivele descriu substantive sau pronume (a careful student), în timp ce adverbele descriu verbe, adjective sau alte adverbe (speak carefully, very good).",
+      "Multe adverbe se formează cu sufixul -ly (quick → quickly, careful → carefully), dar există forme neregulate (good → well).",
+      "Unele cuvinte au aceeași formă pentru adjectiv și adverb (fast, hard, late, early) și își schimbă sensul în funcție de context.",
+      "Adjectivele în -ing și -ed se diferențiază prin sens (boring – care provoacă plictiseală; bored – care simte plictiseală).",
+      "Adverbele pot apărea și la începutul propoziției pentru a exprima atitudinea vorbitorului (Fortunately, nobody was hurt)."
+    ],
+    "examples": [
+      "She is a very careful driver and she drives carefully.",
+      "The lecture was so boring that many students felt bored.",
+      "He speaks English fluently and writes very well."
+    ]
+  },
+  {
+    "id": "word_formation",
+    "title": "Word Formation",
+    "group": "Vocabular",
+    "level": "C1",
+    "theory": [
+      "Word formation studiază modul în care se formează cuvintele prin prefixe, sufixe și schimbări interne de structură.",
+      "Prefixele (un-, in-, dis-, re-, over-, under-) modifică sensul cuvântului de bază (happy → unhappy, do → undo).",
+      "Sufixele pentru substantive (-ment, -tion, -ness, -ity, -er/-or) și adjective (-able, -ous, -ive, -less, -ful) schimbă clasa gramaticală.",
+      "Uneori apar modificări ortografice la adăugarea sufixelor (decide → decision, deep → depth, wide → width).",
+      "În examene, exercițiile de word formation testează capacitatea de a recunoaște familia de cuvinte și de a alege forma corectă în context."
+    ],
+    "examples": [
+      "The success of the project depended on effective cooperation between departments.",
+      "She is a very creative person with a lot of imagination.",
+      "Regular practice can significantly improve your performance."
+    ]
+  }
+]

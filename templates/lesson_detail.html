@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{{ lesson.title }}</h1>
+<p><em>{{ lesson.group }} – Nivel {{ lesson.level }}</em></p>
+
+<h2>Teorie (în română)</h2>
+<ul>
+    {% for line in lesson.theory %}
+        <li>{{ line }}</li>
+    {% endfor %}
+</ul>
+
+<h2>Exemple</h2>
+<ul>
+    {% for ex in lesson.examples %}
+        <li>{{ ex }}</li>
+    {% endfor %}
+</ul>
+
+<a href="{{ url_for('lessons_menu') }}">← Back to lessons</a>
+{% endblock %}

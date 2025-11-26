@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Exercises – {{ category }}</h1>
+
+<form method="POST">
+    {% for ex in exercises %}
+        <div class="exercise-box">
+            <p><strong>{{ loop.index }}.</strong> {{ ex.question }}</p>
+
+            {% if ex.type == "multiple_choice" and ex.options %}
+                {% for opt in ex.options %}
+                    <label>
+                        <input type="radio" name="answer_{{ loop.index0 }}" value="{{ opt }}">
+                        {{ opt }}
+                    </label><br>
+                {% endfor %}
+            {% else %}
+                <input type="text" name="answer_{{ loop.index0 }}" placeholder="Your answer">
+            {% endif %}
+
+            {% if results %}
+                {% if results[loop.index0] %}
+                    <p class="correct">✔ Corect!</p>
+                {% else %}
+                    <p class="incorrect">✖ Greșit. (Răspuns corect: {{ corrections[loop.index0] }})</p>
+                {% endif %}
+            {% endif %}
+        </div>
+        <hr>
+    {% endfor %}
+    <button type="submit">Check answers</button>
+</form>
+
+<a href="{{ url_for('exercises_menu') }}">← Back to categories</a>
+{% endblock %}

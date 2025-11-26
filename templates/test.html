@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Final Mixed Test (100 questions)</h1>
+<p>Answer all questions. Some are easier, some are more advanced.</p>
+
+<form method="POST">
+    {% for q in questions %}
+        <div class="question-card">
+            <p><strong>{{ loop.index }}.</strong> {{ q.question }}</p>
+
+            {% if q.type == "multiple_choice" and q.options %}
+                {% for opt in q.options %}
+                    <label>
+                        <input type="radio" name="q_{{ q.id }}" value="{{ opt }}">
+                        {{ opt }}
+                    </label><br>
+                {% endfor %}
+            {% else %}
+                <input type="text" name="q_{{ q.id }}" placeholder="Your answer">
+            {% endif %}
+
+            {% if score %}
+                {% if corrections[loop.index0] %}
+                    <p class="incorrect">✖ Greșit. (Răspuns corect: {{ corrections[loop.index0] }})</p>
+                {% else %}
+                    <p class="correct">✔ Corect!</p>
+                {% endif %}
+            {% endif %}
+        </div>
+        <hr>
+    {% endfor %}
+    <button type="submit">Trimite testul</button>
+</form>
+
+{% if score %}
+    <div class="result-box">
+        <h2>Scorul tău: {{ score }}</h2>
+    </div>
+{% endif %}
+{% endblock %}
