@@ -1,14 +1,22 @@
 {% extends "base.html" %}
+
 {% block content %}
 <h1>Lessons</h1>
-<p>Select a lesson to study the full Romanian theory and examples.</p>
 
-<div class="card-grid">
+<p>Select a lesson to view detailed explanations and examples.</p>
+
+<div class="lesson-list">
     {% for lesson in lessons %}
-        <a href="{{ url_for('lesson_detail', lesson_id=lesson.id) }}" class="card">
+        <div class="lesson-card">
             <h2>{{ lesson.title }}</h2>
-            <p>{{ lesson.group }} – Nivel {{ lesson.level }}</p>
-        </a>
+            <p>{{ lesson.short_description }}</p>
+            <a href="{{ url_for('lesson_detail', lesson_id=lesson.id) }}" class="btn">View Lesson</a>
+        </div>
     {% endfor %}
 </div>
+
+<br>
+
+<a href="{{ url_for('index') }}" class="back-btn">← Back to Home</a>
+
 {% endblock %}
