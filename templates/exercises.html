@@ -1,35 +1,26 @@
-{% extends "base.html" %}
-{% block content %}
-<h1>Exercises – {{ category }}</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercises</title>
+</head>
+<body>
 
-<form method="POST">
-    {% for ex in exercises %}
-        <div class="exercise-box">
-            <p><strong>{{ loop.index }}.</strong> {{ ex.question }}</p>
+<h1>Exercises</h1>
 
-            {% if ex.type == "multiple_choice" and ex.options %}
-                {% for opt in ex.options %}
-                    <label>
-                        <input type="radio" name="answer_{{ loop.index0 }}" value="{{ opt }}">
-                        {{ opt }}
-                    </label><br>
-                {% endfor %}
-            {% else %}
-                <input type="text" name="answer_{{ loop.index0 }}" placeholder="Your answer">
-            {% endif %}
+<nav>
+    <a href="{{ url_for('index') }}">Home</a> |
+    <a href="{{ url_for('lessons_page') }}">Lessons</a> |
+    <a href="{{ url_for('tests_page') }}">Tests</a> |
+    <a href="{{ url_for('translate_page') }}">Translate</a>
+</nav>
 
-            {% if results %}
-                {% if results[loop.index0] %}
-                    <p class="correct">✔ Corect!</p>
-                {% else %}
-                    <p class="incorrect">✖ Greșit. (Răspuns corect: {{ corrections[loop.index0] }})</p>
-                {% endif %}
-            {% endif %}
-        </div>
-        <hr>
+<ul>
+    {% for exercise in exercises %}
+        <li>{{ exercise.question }}</li>
     {% endfor %}
-    <button type="submit">Check answers</button>
-</form>
+</ul>
 
-<a href="{{ url_for('exercises_menu') }}">← Back to categories</a>
-{% endblock %}
+</body>
+</html>

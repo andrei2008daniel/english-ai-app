@@ -1,21 +1,23 @@
-{% extends "base.html" %}
-{% block content %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ lesson.title }}</title>
+</head>
+<body>
+
 <h1>{{ lesson.title }}</h1>
-<p><em>{{ lesson.group }} – Nivel {{ lesson.level }}</em></p>
 
-<h2>Teorie (în română)</h2>
-<ul>
-    {% for line in lesson.theory %}
-        <li>{{ line }}</li>
-    {% endfor %}
-</ul>
+<nav>
+    <a href="{{ url_for('index') }}">Home</a> |
+    <a href="{{ url_for('lessons_page') }}">Back to Lessons</a> |
+    <a href="{{ url_for('exercises_page') }}">Exercises</a> |
+    <a href="{{ url_for('tests_page') }}">Tests</a> |
+    <a href="{{ url_for('translate_page') }}">Translate</a>
+</nav>
 
-<h2>Exemple</h2>
-<ul>
-    {% for ex in lesson.examples %}
-        <li>{{ ex }}</li>
-    {% endfor %}
-</ul>
+<p>{{ lesson.theory }}</p>
 
-<a href="{{ url_for('lessons') }}">← Back to lessons</a>
-{% endblock %}
+</body>
+</html>
