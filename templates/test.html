@@ -1,38 +1,25 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Test</title>
-</head>
-<body>
+{% extends "base.html" %}
+{% block content %}
+<div class="container mt-4">
 
-<h1>Test</h1>
+    <h2 class="mb-3 text-center">Test — Level {{ level }}</h2>
 
-<nav>
-    <a href="{{ url_for('index') }}">Home</a> |
-    <a href="{{ url_for('lessons_page') }}">Lessons</a> |
-    <a href="{{ url_for('exercises_page') }}">Exercises</a> |
-    <a href="{{ url_for('translate_page') }}">Translate</a>
-</nav>
-
-<form method="post">
-    {% for question in test %}
-        <p><strong>{{ question.question }}</strong></p>
-        {% for option in question.options %}
-            <label>
-                <input type="radio" name="{{ question.id }}" value="{{ option }}">
-                {{ option }}
-            </label><br>
+    <form method="POST">
+        {% for q in questions %}
+        <div class="card mb-3">
+            <div class="card-body">
+                <p><strong>{{ loop.index }}.</strong> {{ q.question }}</p>
+                {% for opt in q.options %}
+                <div>
+                    <input type="radio" name="q{{ loop.parent.index }}" value="{{ opt }}">
+                    {{ opt }}
+                </div>
+                {% endfor %}
+            </div>
+        </div>
         {% endfor %}
-        <br>
-    {% endfor %}
-    <button type="submit">Submit</button>
-</form>
+        <button class="btn btn-primary w-100">Submit</button>
+    </form>
 
-{% if score is defined %}
-    <h2>Your score: {{ score }} / {{ total }}</h2>
-{% endif %}
-
-</body>
-</html>
+</div>
+{% endblock %}

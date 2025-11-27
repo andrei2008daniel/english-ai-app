@@ -1,23 +1,12 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ lesson.title }}</title>
-</head>
-<body>
+{% extends "base.html" %}
+{% block content %}
+<div class="container mt-4">
+    <h2>{{ lesson.title }}</h2>
 
-<h1>{{ lesson.title }}</h1>
+    <pre style="white-space: pre-wrap; font-size: 1.1rem; padding: 15px; background: #f8f9fa; border-radius: 6px;">
+{{ lesson.theory }}
+    </pre>
 
-<nav>
-    <a href="{{ url_for('index') }}">Home</a> |
-    <a href="{{ url_for('lessons_page') }}">Back to Lessons</a> |
-    <a href="{{ url_for('exercises_page') }}">Exercises</a> |
-    <a href="{{ url_for('tests_page') }}">Tests</a> |
-    <a href="{{ url_for('translate_page') }}">Translate</a>
-</nav>
-
-<p>{{ lesson.theory }}</p>
-
-</body>
-</html>
+    <a href="{{ url_for('lessons_page') }}" class="btn btn-secondary mt-3">Back to Lessons</a>
+</div>
+{% endblock %}

@@ -1,20 +1,26 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>English AI App</title>
-</head>
-<body>
-    <h1>Welcome to the English AI App</h1>
+{% extends "base.html" %}
+{% block content %}
+<div class="container mt-5">
+    <h1 class="text-center">Welcome to the English AI App</h1>
+    <p class="text-center">This app helps you study English with AI-assisted lessons, exercises and tests.</p>
 
-    <nav>
-        <a href="{{ url_for('lessons_page') }}">Lessons</a> |
-        <a href="{{ url_for('exercises_page') }}">Exercises</a> |
-        <a href="{{ url_for('tests_page') }}">Tests</a> |
-        <a href="{{ url_for('translate_page') }}">Translate</a>
-    </nav>
+    <div class="row mt-4">
+        <div class="col-md-4 text-center">
+            <a href="{{ url_for('lessons_page') }}" class="btn btn-primary btn-lg w-100">Lessons</a>
+        </div>
+        <div class="col-md-4 text-center">
+            <a href="{{ url_for('exercises_page') }}" class="btn btn-success btn-lg w-100">Exercises</a>
+        </div>
+        <div class="col-md-4 text-center">
+            <a href="{{ url_for('tests_page') }}" class="btn btn-warning btn-lg w-100">Tests</a>
+        </div>
+    </div>
 
-    <p>This app helps you learn and practice English grammar and vocabulary.</p>
-</body>
-</html>
+    <div class="row mt-4">
+        <div class="col-md-12 text-center">
+            <a href="{{ url_for('translate_page') }}" class="btn btn-info btn-lg w-50">AI Translator</a>
+        </div>
+    </div>
+
+</div>
+{% endblock %}
